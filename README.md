@@ -2,6 +2,7 @@
 
 **Algebraic Obstructions, Certified Rational Semidefinite Programming Bounds, Symbolic Almost-4-Unitary Constructions, and Cloud-Scale SDP Feasibility Barriers**
 
+[![DOI](https://zenodo.org/badge/github/1474783001.svg)](https://doi.org/10.5281/zenodo.24709491)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Release: v1.0.0](https://img.shields.io/badge/Release-v1.0.0-brightgreen.svg)](https://github.com/0xVora/ame-8-4/releases/tag/v1.0.0)
 [![Exact Verification: 26/26 PASS](https://img.shields.io/badge/Exact%20Verification-26%2F26%20PASS-success.svg)](REPRODUCIBILITY.md)
@@ -120,7 +121,10 @@ For full artifact evaluation instructions, C++17 rebuild commands, and cloud MOS
 
 ## Citation
 
-If you use these proofs, exact rational certificates, HPC benchmarks, or code in your research, please cite this release (also available via GitHub's *"Cite this repository"* button through [`CITATION.cff`](CITATION.cff)):
+If you use these proofs, exact rational certificates, HPC benchmarks, or code in your research, please cite this release via Zenodo (also available through GitHub's *"Cite this repository"* button via [`CITATION.cff`](CITATION.cff)):
+
+- **Version `v1.0.0` DOI (for exact reproducibility):** [`10.5281/zenodo.24709492`](https://doi.org/10.5281/zenodo.24709492)
+- **Concept DOI (all versions, always latest):** [`10.5281/zenodo.24709491`](https://doi.org/10.5281/zenodo.24709491)
 
 ```bibtex
 @software{ame84_investigation_2026,
@@ -128,7 +132,9 @@ If you use these proofs, exact rational certificates, HPC benchmarks, or code in
   title        = {On the Existence of {AME}(8, 4) Pure Quantum States and ((8, 1, 5))\_4 Quantum {MDS} Codes: Algebraic Obstructions, Certified {SDP} Bounds, and Cloud-Scale Feasibility Barriers},
   version      = {1.0.0},
   year         = {2026},
-  url          = {https://github.com/0xVora/ame-8-4},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24709492},
+  url          = {https://doi.org/10.5281/zenodo.24709492},
   license      = {MIT}
 }
 ```
