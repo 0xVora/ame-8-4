@@ -115,7 +115,7 @@ For full artifact evaluation instructions, C++17 rebuild commands, and cloud MOS
 4. F. Huber, O. Gühne, and J. Siewert, *Absolutely maximally entangled states of seven qubits do not exist*, Phys. Rev. Lett. **118**, 200502 (2017), `arXiv:1608.06228`.
 5. L. Qi, G. Zhang, and G. Ni, *How entangled can a multi-party system possibly be?*, Phys. Lett. A **382**, 1465–1471 (2018), `arXiv:1708.05793`.
 6. S. A. Rather, A. Burchardt, W. Bruzda, G. Rajchel-Mieldzioć, A. Lakshminarayan, and K. Życzkowski, *Thirty-six entangled officers of Euler: Quantum solution to a classically impossible problem*, Phys. Rev. Lett. **128**, 080507 (2022), `arXiv:2104.05122`.
-7. M. Grassl and F. Huber, *Non-existence of $[\![8, 0, 5]\!]_4$ stabilizer codes*, `arXiv:2401.06618` (2024).
+7. S. Ball, E. Moreno, and R. Simoens, *Stabiliser codes over fields of even order*, IEEE Trans. Inf. Theory **71**, 3707–3718 (2025), `arXiv:2401.06618`.
 8. G. Anglès Munné, A. Nemec, and F. Huber, *SDP bounds on quantum codes*, `arXiv:2408.10323` (2024).
 
 ---
