@@ -1,0 +1,26 @@
+{
+  "s8_pair_orbit_check": {
+    "total_pairs": 595,
+    "orbit_I_overlap2_pairs": 315,
+    "orbit_II_overlap3_pairs": 280
+  },
+  "total_orbits_checked": 675,
+  "undecided_c512": 216,
+  "good_34_summary": {
+    "total": 675,
+    "pm1_sat": 459,
+    "c512_exact_Z_unsat": 0
+  },
+  "good_33_summary": {
+    "total": 0,
+    "pm1_sat": 0,
+    "c512_exact_Z_unsat": 0
+  },
+  "min_cauchy_schwarz_lb_on_le2_bad_cuts": "3/256",
+  "sub_3over256_combinatorial_candidates_count": 0,
+  "any_sub_3over256_state_exists_over_C512": false,
+  "unconditional_global_min_excess_on_512_additive": "3/256",
+  "sample_33of35_symbolic_state": null,
+  "sub_3over256_details": [],
+  "elapsed_sec": 22.918216943740845
+}

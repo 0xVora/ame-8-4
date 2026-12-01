@@ -1,0 +1,9 @@
+{
+  "exact_pauli_stabilizer_4th_order": {
+    "consistent_linear_over_Q": true,
+    "indep_eqs": 88,
+    "total_x_vars": 97,
+    "unique_x_psd_feasible": false,
+    "x_unique": null
+  }
+}

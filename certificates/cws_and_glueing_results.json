@@ -1,0 +1,63 @@
+{
+  "ame9_4_circulant_f4_row0": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1
+  ],
+  "ame10_4_circulant_f4_row0": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    1,
+    3,
+    2,
+    1,
+    1
+  ],
+  "punctured_mds_coherent_superposition_exclusion": {
+    "ame9_wt5_punctured_wt4_count": 210,
+    "ame9_distinct_logical_paulis_annihilated": 15,
+    "ame9_total_nontrivial_logical_paulis": 15,
+    "ame9_pure_superposition_possible": false,
+    "ame10_wt6_punctured_wt4_count": 1050,
+    "ame10_distinct_wt2_logical_paulis_annihilated": 225,
+    "ame10_total_wt2_logical_paulis": 225,
+    "ame10_all_225_annihilated": true
+  },
+  "lu_glueing_4x_ame74_optimization": {
+    "ansatz": "4 x AME(7, 4) Local-Unitary Glueing (21 SU(4) gates, 336 real parameters)",
+    "num_restarts": 4,
+    "best_35cut_purity_excess": 0.0736962961724228,
+    "best_max_singular_value_deviation_from_1_over_16": 0.06245796462251235,
+    "restarts": [
+      {
+        "seed": 100,
+        "total_purity_excess": 0.07687236167082823,
+        "max_sv_dev": 0.062416109250948294
+      },
+      {
+        "seed": 101,
+        "total_purity_excess": 0.08186967628123692,
+        "max_sv_dev": 0.06248825310902878
+      },
+      {
+        "seed": 102,
+        "total_purity_excess": 0.0736962961724228,
+        "max_sv_dev": 0.06245796462251235
+      },
+      {
+        "seed": 103,
+        "total_purity_excess": 0.07476004109758166,
+        "max_sv_dev": 0.062493444988798774
+      }
+    ]
+  }
+}

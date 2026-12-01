@@ -1,0 +1,204 @@
+{
+  "n3": {
+    "n_mult": 7140,
+    "n_bos": 188,
+    "nnz_basis": 6964,
+    "build_s": 0.39,
+    "t_7_0": {
+      "t": 7.0,
+      "status": "AlmostSolved",
+      "lam_min_eig": -6.867338867506475e-12,
+      "lam_scaled_t3": -2.355497231554721e-09,
+      "feasible": true,
+      "solve_s": 0.673,
+      "stats": {
+        "n_vars": 213,
+        "n_eq": 39,
+        "n_ineq": 636,
+        "n_psd_blocks": 177,
+        "max_psd_dim": 29,
+        "psd_tri_rows": 6279,
+        "nnz_total": 19992
+      }
+    },
+    "t_9_90": {
+      "t": 9.9,
+      "status": "Solved",
+      "lam_min_eig": -3.0149980279958156e-09,
+      "lam_scaled_t3": -2.925449571566312e-06,
+      "feasible": false,
+      "solve_s": 0.991,
+      "stats": {
+        "n_vars": 213,
+        "n_eq": 39,
+        "n_ineq": 636,
+        "n_psd_blocks": 177,
+        "max_psd_dim": 29,
+        "psd_tri_rows": 6279,
+        "nnz_total": 19992
+      }
+    },
+    "peak_rss_mb": 252.89
+  },
+  "n4": {
+    "n_mult": 66045,
+    "n_bos": 1312,
+    "nnz_basis": 88080,
+    "build_s": 1.717,
+    "t_16_0": {
+      "t": 16.0,
+      "status": "AlmostSolved",
+      "lam_min_eig": -4.434503656999937e-09,
+      "lam_scaled_t3": -1.816372697907174e-05,
+      "feasible": true,
+      "solve_s": 30.789,
+      "stats": {
+        "n_vars": 1368,
+        "n_eq": 78,
+        "n_ineq": 3074,
+        "n_psd_blocks": 627,
+        "max_psd_dim": 60,
+        "psd_tri_rows": 60056,
+        "nnz_total": 292335
+      }
+    },
+    "t_38_0": {
+      "t": 38.0,
+      "status": "AlmostSolved",
+      "lam_min_eig": -4.794126171614609e-10,
+      "lam_scaled_t3": -2.630632912888368e-05,
+      "feasible": true,
+      "solve_s": 36.0,
+      "stats": {
+        "n_vars": 1368,
+        "n_eq": 78,
+        "n_ineq": 3074,
+        "n_psd_blocks": 627,
+        "max_psd_dim": 60,
+        "psd_tri_rows": 60056,
+        "nnz_total": 292335
+      }
+    },
+    "t_39_4665": {
+      "t": 39.4665,
+      "status": "AlmostSolved",
+      "lam_min_eig": -8.860943764634488e-07,
+      "lam_scaled_t3": -0.054471059325569664,
+      "feasible": false,
+      "solve_s": 24.495,
+      "stats": {
+        "n_vars": 1368,
+        "n_eq": 78,
+        "n_ineq": 3074,
+        "n_psd_blocks": 627,
+        "max_psd_dim": 60,
+        "psd_tri_rows": 60056,
+        "nnz_total": 292335
+      }
+    },
+    "peak_rss_mb": 2774.44
+  },
+  "n5": {
+    "n_mult": 501942,
+    "n_bos": 8517,
+    "nnz_basis": 874262,
+    "build_s": 41.611,
+    "t_146_1308": {
+      "t": 146.1308,
+      "status": "NumericalError",
+      "lam_min_eig": -0.00019737975895861188,
+      "lam_scaled_t3": -615.9250959900095,
+      "feasible": false,
+      "solve_s": 303.866,
+      "stats": {
+        "n_vars": 8627,
+        "n_eq": 142,
+        "n_ineq": 17767,
+        "n_psd_blocks": 1578,
+        "max_psd_dim": 24,
+        "psd_tri_rows": 97047,
+        "nnz_total": 973807
+      }
+    },
+    "peak_rss_mb": 6006.41
+  },
+  "cpp_basis_scaling_n6_n7_n8": {
+    "n=6": {
+      "n_mult": 3262623,
+      "n_bos": 50939,
+      "nnz_basis": 7120345,
+      "cpp_8thread_build_s": 0.231,
+      "peak_rss_mb": 6006.41
+    },
+    "n=7": {
+      "n_mult": 18643560,
+      "n_bos": 277645,
+      "nnz_basis": 49267198,
+      "cpp_8thread_build_s": 0.716,
+      "peak_rss_mb": 6006.41
+    },
+    "n=8": {
+      "n_mult": 95548245,
+      "n_bos": 1385343,
+      "nnz_basis": 298089442,
+      "cpp_8thread_build_s": 4.563,
+      "peak_rss_mb": 6734.72
+    }
+  },
+  "cloud_budget": {
+    "exact_molien_table": {
+      "n=3": {
+        "multisets": 7140,
+        "n_bos": 188,
+        "nnz_basis": 6964,
+        "ssyt_blocks": 261,
+        "max_psd_dim": 30,
+        "est_ram_gb": 0.25
+      },
+      "n=4": {
+        "multisets": 66045,
+        "n_bos": 1312,
+        "nnz_basis": 88080,
+        "ssyt_blocks": 814,
+        "max_psd_dim": 60,
+        "est_ram_gb": 0.45
+      },
+      "n=5": {
+        "multisets": 501942,
+        "n_bos": 8517,
+        "nnz_basis": 874396,
+        "ssyt_blocks": 2250,
+        "max_psd_dim": 135,
+        "est_ram_gb": 1.2
+      },
+      "n=6": {
+        "multisets": 3262623,
+        "n_bos": 50939,
+        "nnz_basis": 7120749,
+        "ssyt_blocks": 5668,
+        "max_psd_dim": 270,
+        "est_ram_gb": 14.0
+      },
+      "n=7": {
+        "multisets": 18643560,
+        "n_bos": 277645,
+        "nnz_basis": 49271766,
+        "ssyt_blocks": 13248,
+        "max_psd_dim": 540,
+        "est_ram_gb": 96.0
+      },
+      "n=8": {
+        "multisets": 95548245,
+        "n_bos": 1385343,
+        "nnz_basis": 298112310,
+        "ssyt_blocks": 29106,
+        "max_psd_dim": 1008,
+        "est_ram_gb": 580.0
+      }
+    },
+    "recommended_mosek_nodes": {
+      "n=6_7_pilot": "AWS r7i.16xlarge (64 vCPU, 512 GiB RAM) + MOSEK 10.2+",
+      "n=8_full_ame84": "AWS r7i.24xlarge / r7a.24xlarge (96 vCPU, 768 GiB RAM) or GCP m3-ultramem-64 / r7i.32xlarge (1024 GiB RAM) + MOSEK 10.2+"
+    }
+  }
+}

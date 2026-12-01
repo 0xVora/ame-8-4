@@ -1,0 +1,54 @@
+{
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "num_central_projectors": 924,
+    "zero_by_global_s4": 327,
+    "general": {
+      "indep_exact_eqs": 702,
+      "total_vars": 1174,
+      "free_vars": 472,
+      "z3_lp_sat": true,
+      "lambda_star": 7.960863549589352e-09,
+      "status": "Solved",
+      "sdp_feasible": true,
+      "elapsed_sec": 5.691534996032715
+    },
+    "abelian_stab": {
+      "indep_exact_eqs": 738,
+      "total_vars": 1174,
+      "free_vars": 436,
+      "z3_lp_sat": true,
+      "lambda_star": -3.716685861841636e-13,
+      "status": "Solved",
+      "sdp_feasible": true,
+      "elapsed_sec": 5.509971857070923
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "num_central_projectors": 3003,
+    "zero_by_global_s4": 792,
+    "general": {
+      "indep_exact_eqs": 1805,
+      "total_vars": 4425,
+      "free_vars": 2620,
+      "z3_lp_sat": true,
+      "lambda_star": 2.401438937664018e-11,
+      "status": "AlmostSolved",
+      "sdp_feasible": true,
+      "elapsed_sec": 180.95424628257751
+    },
+    "abelian_stab": {
+      "indep_exact_eqs": 1901,
+      "total_vars": 4425,
+      "free_vars": 2524,
+      "z3_lp_sat": true,
+      "lambda_star": -5.090287705263148e-11,
+      "status": "AlmostSolved",
+      "sdp_feasible": true,
+      "elapsed_sec": 182.41071486473083
+    }
+  }
+}

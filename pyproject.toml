@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ame-8-4"
+version = "1.0.0"
+description = "Exact algebraic obstructions, certified rational SDP bounds, and symbolic almost-4-unitary constructions for AME(8, 4) / ((8, 1, 5))_4"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "0xVora" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "sympy>=1.12",
+    "z3-solver>=4.12",
+    "cvxpy>=1.5",
+    "clarabel>=0.7",
+]
+
+[project.optional-dependencies]
+hpc = [
+    "torch>=2.2",
+    "mosek>=10.2",
+]

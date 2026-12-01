@@ -1,0 +1,24 @@
+{
+  "ame64": {
+    "sat": true,
+    "z3_status": "sat",
+    "unique_eqs": 245
+  },
+  "ame84": {
+    "standalone": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 696
+    },
+    "with_21_pauli": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 120
+    },
+    "with_stab_pauli": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 120
+    }
+  }
+}

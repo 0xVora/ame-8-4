@@ -1,0 +1,33 @@
+{
+  "theorem8A_anf_degree_bound": {
+    "max_possible_algebraic_degree": 11,
+    "total_anf_monomials": 65536,
+    "total_forbidden_monomials": 7389,
+    "forbidden_by_degree": {
+      "9": "560/11440",
+      "10": "1736/8008",
+      "11": "2576/4368",
+      "12": "1820/1820",
+      "13": "560/560",
+      "14": "120/120",
+      "15": "16/16",
+      "16": "1/1"
+    }
+  },
+  "theorem8B_symmetric_quartic_hypergraph": {
+    "PSL(2, 7)": {
+      "total_F4_8_orbits_under_GxS3": 110,
+      "wt_2_to_4_hypergraph_orbits": 19,
+      "indep_F2_hypergraph_generators": 19,
+      "total_states_exhaustively_checked": 524288,
+      "ame84_survivors": 0
+    },
+    "AGammaL(1, 8)": {
+      "total_F4_8_orbits_under_GxS3": 97,
+      "wt_2_to_4_hypergraph_orbits": 15,
+      "indep_F2_hypergraph_generators": 15,
+      "total_states_exhaustively_checked": 32768,
+      "ame84_survivors": 0
+    }
+  }
+}

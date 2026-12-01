@@ -1,0 +1,47 @@
+{
+  "theorem_29a": {
+    "farkas_multipliers_k0_to_k4": [
+      "0",
+      "0",
+      "1",
+      "-3",
+      "6"
+    ],
+    "shell_identity_coeffs_w0_to_w8": [
+      "280",
+      "126",
+      "45",
+      "10",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+    ],
+    "shell_identity_rhs": "49/64",
+    "universal_lower_bound_lambda_max_sq": "1/16384",
+    "universal_upper_bound_lambda_max_sq": "7/2560",
+    "universal_min_t": "2560/7",
+    "universal_lower_bound_gme": "2553/2560",
+    "boundary_shell_distribution": [
+      "7/2560",
+      "0",
+      "0",
+      "0",
+      "21/256",
+      "63/160",
+      "0",
+      "15/32",
+      "27/512"
+    ],
+    "z3_strict_unsat_above_7_over_2560": true
+  },
+  "theorem_29b": {
+    "ame44_t16_lam_star": 1.927502761061365e-09,
+    "ame64_t64_lam_star": 7.79892066480951e-11,
+    "ame84_t256_lam_star": 0.0035842293921379375,
+    "ame84_t350_lam_star": 0.0005133661882470193,
+    "ame84_t512_lam_star": 6.536744794298197e-11
+  },
+  "elapsed_sec": 27.32063603401184
+}

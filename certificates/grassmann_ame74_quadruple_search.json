@@ -1,0 +1,31 @@
+{
+  "best_loss_35": 0.07241196978469008,
+  "best_times_256": 18.53746426488066,
+  "runs": [
+    {
+      "seed": 0,
+      "init_loss_times_256": 26.290619317370638,
+      "final_loss_35": 0.07242502711421758,
+      "final_times_256": 18.5408069412397,
+      "min_singular_value_all_35_cuts": 0.0004946242843133161,
+      "horiz_grad_norm": 0.0002089002972095347
+    },
+    {
+      "seed": 1,
+      "init_loss_times_256": 26.272118241752104,
+      "final_loss_35": 0.07242447323996391,
+      "final_times_256": 18.54066514943076,
+      "min_singular_value_all_35_cuts": 0.0007865312566858008,
+      "horiz_grad_norm": 0.0002755586207714252
+    },
+    {
+      "seed": 2,
+      "init_loss_times_256": 26.27021766267837,
+      "final_loss_35": 0.07241196978469008,
+      "final_times_256": 18.53746426488066,
+      "min_singular_value_all_35_cuts": 0.0016241479929886365,
+      "horiz_grad_norm": 0.0003591632774765613
+    }
+  ],
+  "elapsed_sec": 242.30968189239502
+}

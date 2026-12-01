@@ -1,0 +1,56 @@
+{
+  "ame44": {
+    "n": 4,
+    "D": 4,
+    "L": 3,
+    "num_y": 2,
+    "num_q": 2,
+    "num_r": 3,
+    "standalone": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 30,
+      "unique_ineqs": 336
+    }
+  },
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "L": 4,
+    "num_y": 9,
+    "num_q": 14,
+    "num_r": 336,
+    "standalone": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 105,
+      "unique_ineqs": 756
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "L": 5,
+    "num_y": 24,
+    "num_q": 48,
+    "num_r": 5407,
+    "standalone": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 303,
+      "unique_ineqs": 1512
+    },
+    "with_21_pauli": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 35,
+      "unique_ineqs": 1512
+    },
+    "with_stab_pauli": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 35,
+      "unique_ineqs": 1512
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "theorem_30a": {
+    "exact_zi_commutator_checks": 675,
+    "zero_error_over_Z_i": true,
+    "m64_central_simple_gram_err": 0.0,
+    "haar_nonclifford_holonomy_err": 1.6805343517796937e-16,
+    "haar_nonclifford_cross_comm_err": 8.61149897933603e-17
+  },
+  "theorem_30b": {
+    "haar_wt_decomposition_err": 1.4210854715202004e-14,
+    "ame64_norm_split_wt3_wt4": [
+      4,
+      12
+    ],
+    "ame84_exact_norm_split_wt4_wt5": [
+      20,
+      44
+    ],
+    "haar_10_involution_100_Pi5_saturation_err": 5.4569682106375694e-12,
+    "ame84_15_involution_saturation_constant": 225
+  },
+  "elapsed_sec": 4.225300073623657
+}

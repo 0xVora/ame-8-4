@@ -1,0 +1,34 @@
+{
+  "n_sites": 6,
+  "enforce_ame": false,
+  "solver": "mosek",
+  "n_mult": 3262623,
+  "n_bos_raw": 50939,
+  "n_bos_active": 41379,
+  "max_ppt_uvars": 2000,
+  "build_s": 20.747,
+  "peak_rss_mb": 20588.11,
+  "results": [
+    {
+      "t": 579.4188,
+      "status": "solsta.optimal",
+      "lam_min_eig": -1.516939869554715e-12,
+      "dobj": -1.516939869554715e-12,
+      "strict_feasible_1e9": true,
+      "lam_scaled_t3": -0.00029508430653786625,
+      "feasible": true,
+      "rk_eq_extra": 5,
+      "solve_s": 2230.356,
+      "peak_rss_mb": 20588.11,
+      "stats": {
+        "n_vars": 41586,
+        "n_eq": 211,
+        "n_ineq": 865,
+        "n_psd_blocks": 4898,
+        "max_psd_dim": 200,
+        "psd_tri_rows": 1456184,
+        "nnz_total": 11826451
+      }
+    }
+  ]
+}

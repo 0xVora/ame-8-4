@@ -1,0 +1,830 @@
+{
+  "PGL(2,7)_triv_full": {
+    "rank_analysis": {
+      "dim": 355,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 230,
+      "generic_min_singular_value": 2.2650799591585014e-19,
+      "num_deficient_cuts": 21,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 230
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 230
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "rank": 230
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": {
+      "involution": [
+        7,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5,
+        0
+      ],
+      "fixed_points": [
+        3,
+        4
+      ],
+      "two_cycles": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "obstructing_cut_A": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "chi_s": 1,
+      "deterministic_schur_max_rank": 232
+    }
+  },
+  "PGL(2,7)_sign_full": {
+    "rank_analysis": {
+      "dim": 161,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 216,
+      "generic_min_singular_value": 9.41931356491278e-20,
+      "num_deficient_cuts": 21,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 216
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 216
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "rank": 216
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": {
+      "involution": [
+        7,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5,
+        0
+      ],
+      "fixed_points": [
+        3,
+        4
+      ],
+      "two_cycles": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "obstructing_cut_A": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "chi_s": -1,
+      "deterministic_schur_max_rank": 216
+    }
+  },
+  "PGL(2,7)_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 40,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 220,
+      "generic_min_singular_value": 1.4603566067855935e-19,
+      "num_deficient_cuts": 21,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 220
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 220
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "rank": 220
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": {
+      "involution": [
+        7,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5,
+        0
+      ],
+      "fixed_points": [
+        3,
+        4
+      ],
+      "two_cycles": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "obstructing_cut_A": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "chi_s": 1,
+      "deterministic_schur_max_rank": 232
+    }
+  },
+  "PGL(2,7)_triv_x_K16_nontriv": {
+    "rank_analysis": {
+      "dim": 21,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 208,
+      "generic_min_singular_value": 4.035185829712349e-20,
+      "num_deficient_cuts": 35,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 208
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 208
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": {
+      "involution": [
+        7,
+        2,
+        1,
+        3,
+        4,
+        6,
+        5,
+        0
+      ],
+      "fixed_points": [
+        3,
+        4
+      ],
+      "two_cycles": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "obstructing_cut_A": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "chi_s": 1,
+      "deterministic_schur_max_rank": 232
+    }
+  },
+  "D8_triv_full": {
+    "rank_analysis": {
+      "dim": 4435,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 232,
+      "generic_min_singular_value": 1.8846058088406014e-19,
+      "num_deficient_cuts": 9,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            4,
+            7
+          ],
+          "rank": 232
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": {
+      "involution": [
+        0,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fixed_points": [
+        0,
+        4
+      ],
+      "two_cycles": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "chi_s": 1,
+      "deterministic_schur_max_rank": 232
+    }
+  },
+  "D8_sign_full": {
+    "rank_analysis": {
+      "dim": 3921,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 216,
+      "generic_min_singular_value": 1.9372190135731234e-19,
+      "num_deficient_cuts": 9,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 216
+        },
+        {
+          "cut": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "rank": 216
+        },
+        {
+          "cut": [
+            0,
+            1,
+            4,
+            7
+          ],
+          "rank": 216
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": {
+      "involution": [
+        0,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "fixed_points": [
+        0,
+        4
+      ],
+      "two_cycles": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "chi_s": -1,
+      "deterministic_schur_max_rank": 216
+    }
+  },
+  "PSL(2,7)_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 66,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.001455204681861237,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "PSL(2,7)_triv_x_K16_triv",
+      "dim": 66,
+      "num_cut_orbits": 3,
+      "best_35cut_purity_excess": 0.37803742278638136,
+      "best_max_sv_err": 0.18751805319545845,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.38957664753522225,
+          "max_sv_err": 0.18749920625025904
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.39496886704040896,
+          "max_sv_err": 0.18753596988094356
+        },
+        {
+          "seed": 1002,
+          "loss_all35": 0.37803742278638136,
+          "max_sv_err": 0.18751805319545845
+        }
+      ]
+    }
+  },
+  "PSL(2,7)_triv_x_K16_nontriv": {
+    "rank_analysis": {
+      "dim": 30,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 232,
+      "generic_min_singular_value": 1.2431869243654745e-19,
+      "num_deficient_cuts": 35,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 240
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "rank": 240
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": null
+  },
+  "AGammaL(1,8)_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 46,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.0031345014833429013,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "AGammaL(1,8)_triv_x_K16_triv",
+      "dim": 46,
+      "num_cut_orbits": 2,
+      "best_35cut_purity_excess": 0.049943506110649995,
+      "best_max_sv_err": 0.06700229593650672,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.05349806260106364,
+          "max_sv_err": 0.07110029244629901
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.053583265387568524,
+          "max_sv_err": 0.06949157556374333
+        },
+        {
+          "seed": 1002,
+          "loss_all35": 0.049943506110649995,
+          "max_sv_err": 0.06700229593650672
+        }
+      ]
+    }
+  },
+  "AGammaL(1,8)_triv_x_K16_nontriv": {
+    "rank_analysis": {
+      "dim": 30,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 232,
+      "generic_min_singular_value": 4.418120335527104e-19,
+      "num_deficient_cuts": 7,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "rank": 232
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": null
+  },
+  "AGL(1,8)_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 106,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.0013956117160381476,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "AGL(1,8)_triv_x_K16_triv",
+      "dim": 106,
+      "num_cut_orbits": 2,
+      "best_35cut_purity_excess": 0.04999992536649675,
+      "best_max_sv_err": 0.0668750933172387,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.07359022246201695,
+          "max_sv_err": 0.08311528807706
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.04999992536649675,
+          "max_sv_err": 0.0668750933172387
+        },
+        {
+          "seed": 1002,
+          "loss_all35": 0.05071588512458126,
+          "max_sv_err": 0.06863593875984153
+        }
+      ]
+    }
+  },
+  "AGL(1,8)_triv_x_K16_nontriv": {
+    "rank_analysis": {
+      "dim": 74,
+      "full_rank_all_35": false,
+      "min_rank_across_cuts": 232,
+      "generic_min_singular_value": 4.153204798239485e-19,
+      "num_deficient_cuts": 7,
+      "sample_deficient_cuts": [
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "rank": 232
+        },
+        {
+          "cut": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "rank": 232
+        }
+      ]
+    },
+    "theorem5_involution_obstruction": null
+  },
+  "C8_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 550,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.00045891221128716757,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "C8_triv_x_K16_triv",
+      "dim": 550,
+      "num_cut_orbits": 7,
+      "best_35cut_purity_excess": 0.07278724391221303,
+      "best_max_sv_err": 0.06199571317567133,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.07325608156263633,
+          "max_sv_err": 0.06208015242237725
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.07278724391221303,
+          "max_sv_err": 0.06199571317567133
+        }
+      ]
+    }
+  },
+  "Q8_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 556,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.00023931062016543115,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "Q8_triv_x_K16_triv",
+      "dim": 556,
+      "num_cut_orbits": 8,
+      "best_35cut_purity_excess": 0.07195587127601873,
+      "best_max_sv_err": 0.061923855702004905,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.07210485061120282,
+          "max_sv_err": 0.06212761561272341
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.07195587127601873,
+          "max_sv_err": 0.061923855702004905
+        }
+      ]
+    }
+  },
+  "E8_triv_x_K16_triv": {
+    "rank_analysis": {
+      "dim": 736,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 8.594511370197148e-05,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "E8_triv_x_K16_triv",
+      "dim": 736,
+      "num_cut_orbits": 14,
+      "best_35cut_purity_excess": 0.07156280403844593,
+      "best_max_sv_err": 0.08644709765807604,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.07193931161233892,
+          "max_sv_err": 0.08631239419974121
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.07156280403844593,
+          "max_sv_err": 0.08644709765807604
+        }
+      ]
+    }
+  },
+  "PSL(2,7)_triv_full": {
+    "rank_analysis": {
+      "dim": 516,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.0005411985831077801,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "PSL(2,7)_triv_full",
+      "dim": 516,
+      "num_cut_orbits": 3,
+      "best_35cut_purity_excess": 0.33034017173450153,
+      "best_max_sv_err": 0.18752385024424367,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.33554647178813035,
+          "max_sv_err": 0.1875197888052299
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.33034017173450153,
+          "max_sv_err": 0.18752385024424367
+        }
+      ]
+    }
+  },
+  "AGammaL(1,8)_triv_full": {
+    "rank_analysis": {
+      "dim": 496,
+      "full_rank_all_35": true,
+      "min_rank_across_cuts": 256,
+      "generic_min_singular_value": 0.00019298733003501108,
+      "num_deficient_cuts": 0,
+      "sample_deficient_cuts": []
+    },
+    "theorem5_involution_obstruction": null,
+    "optimization": {
+      "subspace": "AGammaL(1,8)_triv_full",
+      "dim": 496,
+      "num_cut_orbits": 2,
+      "best_35cut_purity_excess": 0.050521149897551854,
+      "best_max_sv_err": 0.06589970149252777,
+      "runs": [
+        {
+          "seed": 1000,
+          "loss_all35": 0.050521149897551854,
+          "max_sv_err": 0.06589970149252777
+        },
+        {
+          "seed": 1001,
+          "loss_all35": 0.07109837897451068,
+          "max_sv_err": 0.06190823728757994
+        }
+      ]
+    }
+  }
+}

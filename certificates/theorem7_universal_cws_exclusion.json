@@ -1,0 +1,72 @@
+{
+  "theorem": "Theorem 7 (Universal Stabilizer-Coset & CWS Exclusion for K in {1, 2, 4})",
+  "sp42_group_order_verified": 720,
+  "gq22_isotropic_lines": 15,
+  "total_blocking_sets": 7945,
+  "minimal_blocking_sets": 91,
+  "sp42_minimal_blocking_orbits": [
+    {
+      "block_size": 5,
+      "sp42_orbit_size": 6,
+      "rep_paulis": [
+        "XX",
+        "XY",
+        "XZ",
+        "YI",
+        "ZI"
+      ],
+      "z3_qf_nra_status": "unsat"
+    },
+    {
+      "block_size": 6,
+      "sp42_orbit_size": 15,
+      "rep_paulis": [
+        "IX",
+        "IY",
+        "IZ",
+        "XX",
+        "XY",
+        "XZ"
+      ],
+      "z3_qf_nra_status": "unsat"
+    },
+    {
+      "block_size": 7,
+      "sp42_orbit_size": 60,
+      "rep_paulis": [
+        "IX",
+        "IY",
+        "IZ",
+        "XX",
+        "XY",
+        "YX",
+        "YY"
+      ],
+      "z3_qf_nra_status": "unsat"
+    },
+    {
+      "block_size": 9,
+      "sp42_orbit_size": 10,
+      "rep_paulis": [
+        "IY",
+        "IZ",
+        "XI",
+        "XY",
+        "XZ",
+        "YI",
+        "YY",
+        "YZ",
+        "ZX"
+      ],
+      "z3_qf_nra_status": "unsat"
+    }
+  ],
+  "all_91_minimal_blocking_sets_unsat_over_R": true,
+  "exact_wt2_sos_identity_verified": true,
+  "excluded_families": [
+    "All pure states inside ANY [[16, 1]]_2 stabilizer subspace (dim 2)",
+    "All pure states inside ANY [[16, 2]]_2 == [[8, 1]]_4 stabilizer subspace (dim 4, degenerate or non-degenerate, F_2 or F_4)",
+    "All M <= 3 arbitrary non-additive CWS states sum_{a=1}^M c_a Z(w_a)|G> with arbitrary complex amplitudes",
+    "All M = 4 group/coset CWS states sum_{w in w_0 + H} c_w Z(w)|G> with |H| = 4 and arbitrary complex amplitudes"
+  ]
+}

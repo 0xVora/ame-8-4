@@ -1,0 +1,96 @@
+{
+  "min_eig_256_half_H_all_128_cosets": -1.847411831893187e-13,
+  "off_support_min_eig_256_half_H": -1.847411831893187e-13,
+  "negative_cosets_count": 0,
+  "nullities": {
+    "on_support_re": 0,
+    "on_support_im": 26,
+    "off_support_re_total": 48,
+    "off_support_im_total": 48
+  },
+  "exact_rational_ldlt_certified": true,
+  "escape_result": null,
+  "sample_cosets": [
+    {
+      "coset_id": 0,
+      "rep_16bit": 0,
+      "min_eig_256H_re": 23.99999999999998,
+      "min_eig_256H_im": -8.549363821581602e-14,
+      "nullity_re": 0,
+      "nullity_im": 26
+    },
+    {
+      "coset_id": 1,
+      "rep_16bit": 1,
+      "min_eig_256H_re": -1.9762676707590496e-21,
+      "min_eig_256H_im": -1.847411831893187e-13,
+      "nullity_re": 2,
+      "nullity_im": 2
+    },
+    {
+      "coset_id": 2,
+      "rep_16bit": 2,
+      "min_eig_256H_re": 4.0568150100928224e-14,
+      "min_eig_256H_im": -1.1369349400083665e-13,
+      "nullity_re": 2,
+      "nullity_im": 2
+    },
+    {
+      "coset_id": 3,
+      "rep_16bit": 3,
+      "min_eig_256H_re": 5.535962455479083e-15,
+      "min_eig_256H_im": -1.074965380187923e-13,
+      "nullity_re": 2,
+      "nullity_im": 2
+    },
+    {
+      "coset_id": 4,
+      "rep_16bit": 4,
+      "min_eig_256H_re": -2.842252523662389e-14,
+      "min_eig_256H_im": -1.1368683775898274e-13,
+      "nullity_re": 2,
+      "nullity_im": 2
+    },
+    {
+      "coset_id": 5,
+      "rep_16bit": 5,
+      "min_eig_256H_re": 31.9999999999999,
+      "min_eig_256H_im": 31.999999999999964,
+      "nullity_re": 0,
+      "nullity_im": 0
+    },
+    {
+      "coset_id": 6,
+      "rep_16bit": 6,
+      "min_eig_256H_re": 31.99999999999986,
+      "min_eig_256H_im": 23.99999999999999,
+      "nullity_re": 0,
+      "nullity_im": 0
+    },
+    {
+      "coset_id": 7,
+      "rep_16bit": 7,
+      "min_eig_256H_re": 20.000000000000046,
+      "min_eig_256H_im": 19.999999999999975,
+      "nullity_re": 0,
+      "nullity_im": 0
+    },
+    {
+      "coset_id": 8,
+      "rep_16bit": 8,
+      "min_eig_256H_re": -2.0648941150598713e-14,
+      "min_eig_256H_im": -9.482953485475401e-14,
+      "nullity_re": 2,
+      "nullity_im": 2
+    },
+    {
+      "coset_id": 9,
+      "rep_16bit": 9,
+      "min_eig_256H_re": 23.99999999999997,
+      "min_eig_256H_im": 31.999999999999805,
+      "nullity_re": 0,
+      "nullity_im": 0
+    }
+  ],
+  "elapsed_sec": 132.66969799995422
+}

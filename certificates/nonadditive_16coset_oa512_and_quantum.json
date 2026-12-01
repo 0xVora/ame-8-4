@@ -1,0 +1,96 @@
+{
+  "z3_16coset_v5_trials": [
+    {
+      "tag": "Code0_34of35_first5",
+      "num_bad_u": 212,
+      "z3_status": "unsat",
+      "elapsed_sec": 1.7288100719451904
+    },
+    {
+      "tag": "Code0_34of35_last5",
+      "num_bad_u": 194,
+      "z3_status": "unsat",
+      "elapsed_sec": 0.4417152404785156
+    },
+    {
+      "tag": "Code_32of35_first5",
+      "num_bad_u": 218,
+      "z3_status": "unsat",
+      "elapsed_sec": 0.7005288600921631
+    },
+    {
+      "tag": "Code_32of35_even5",
+      "num_bad_u": 210,
+      "z3_status": "unsat",
+      "elapsed_sec": 0.758246898651123
+    },
+    {
+      "tag": "R6_cls0_A",
+      "num_bad_u": 194,
+      "z3_status": "unsat",
+      "elapsed_sec": 0.9323880672454834
+    },
+    {
+      "tag": "R6_cls0_B",
+      "num_bad_u": 202,
+      "z3_status": "unsat",
+      "elapsed_sec": 2.6366353034973145
+    },
+    {
+      "tag": "R6_cls1578_A",
+      "num_bad_u": 244,
+      "z3_status": "unsat",
+      "elapsed_sec": 0.6570920944213867
+    },
+    {
+      "tag": "R6_cls1578_B",
+      "num_bad_u": 200,
+      "z3_status": "unsat",
+      "elapsed_sec": 2.006772994995117
+    },
+    {
+      "tag": "MinDist4_V5_0",
+      "num_bad_u": 246,
+      "z3_status": "unsat",
+      "elapsed_sec": 2.911755084991455
+    },
+    {
+      "tag": "MinDist4_V5_1",
+      "num_bad_u": 228,
+      "z3_status": "unsat",
+      "elapsed_sec": 2.7536330223083496
+    },
+    {
+      "tag": "MinDist4_V5_2",
+      "num_bad_u": 228,
+      "z3_status": "unsat",
+      "elapsed_sec": 1.8359448909759521
+    },
+    {
+      "tag": "MinDist4_V5_3",
+      "num_bad_u": 222,
+      "z3_status": "unsat",
+      "elapsed_sec": 3.128577947616577
+    },
+    {
+      "tag": "MinDist4_V5_4",
+      "num_bad_u": 234,
+      "z3_status": "unsat",
+      "elapsed_sec": 5.846211910247803
+    },
+    {
+      "tag": "MinDist4_V5_5",
+      "num_bad_u": 234,
+      "z3_status": "unsat",
+      "elapsed_sec": 1.5990920066833496
+    }
+  ],
+  "covering_512_quantum": {
+    "initial_missing_4tuples": 768,
+    "final_missing_4tuples": 369,
+    "full_256_cuts": 0,
+    "cauchy_schwarz_lb": 0.0039283343318093295,
+    "best_c512_loss": 0.10443559953874301,
+    "loss_times_256": 26.73551348191821
+  }
+}

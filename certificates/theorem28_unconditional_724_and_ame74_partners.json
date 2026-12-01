@@ -1,0 +1,156 @@
+{
+  "theorem_28a": {
+    "explicit_noncyclic_724_gens13_hex": [
+      "0x2288",
+      "0x11110",
+      "0x20822",
+      "0x44401",
+      "0x88044",
+      "0x1006ed",
+      "0x2043a4",
+      "0x401e36",
+      "0x808b35",
+      "0x1000942",
+      "0x2008013",
+      "0x40015dc",
+      "0x800467c"
+    ],
+    "W_D13": [
+      1,
+      0,
+      0,
+      0,
+      35,
+      546,
+      2380,
+      5230
+    ],
+    "W_D15": [
+      1,
+      0,
+      0,
+      0,
+      245,
+      1932,
+      9730,
+      20860
+    ],
+    "d15_syndrome_ball_k0_to_k3": [
+      1,
+      106,
+      4116,
+      8192
+    ],
+    "dim_B3_V0_perp": 0
+  },
+  "theorem_28b_exhaustive_cpp_classification": {
+    "source_file": "src/theory/prove_724_unconditional.cpp",
+    "raw_c5_subspaces": 28536,
+    "exact_c5_orbits_S5_wr_Sp42": 348,
+    "c5_orbits_extending_to_724": 347,
+    "aut_c5_quotiented_w2_pairs": 256849,
+    "quotiented_724_extensions_checked": 10882,
+    "total_ame74_s14_extensions_checked": 32646,
+    "dim_B3_perp_histogram": {
+      "1": 32185,
+      "2": 440,
+      "3": 21
+    },
+    "global_max_dim_B3_perp_all_stabilizer_ame74": 3
+  },
+  "theorem_28c": {
+    "explicit_dim3_ame74_gens14_hex": [
+      "0x2288",
+      "0x11110",
+      "0x28022",
+      "0x44401",
+      "0x89946",
+      "0x100c9b",
+      "0x20854a",
+      "0x40101d",
+      "0x8043bc",
+      "0x1000e22",
+      "0x20016b5",
+      "0x4004141",
+      "0x800826e",
+      "0x58cb"
+    ],
+    "W_S14_star": [
+      1,
+      0,
+      0,
+      0,
+      105,
+      1008,
+      4830,
+      10440
+    ],
+    "s14_star_syndrome_ball_k0_to_k3": [
+      1,
+      106,
+      4534,
+      16381
+    ],
+    "missed_syndromes": [
+      1835,
+      5101,
+      8192
+    ],
+    "pairwise_missed_coset_sums": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "min_wt": 3,
+        "weight_dist": [
+          0,
+          0,
+          0,
+          8,
+          108,
+          972,
+          4868,
+          10428
+        ]
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "min_wt": 3,
+        "weight_dist": [
+          0,
+          0,
+          0,
+          8,
+          108,
+          972,
+          4868,
+          10428
+        ]
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "min_wt": 3,
+        "weight_dist": [
+          0,
+          0,
+          0,
+          8,
+          108,
+          972,
+          4868,
+          10428
+        ]
+      }
+    ],
+    "stabilizer_ame74_slice_in_continuous_ame84_possible": false,
+    "nonadditive_cws_744_over_any_ame74_possible": false
+  },
+  "elapsed_sec": 0.0058171749114990234
+}

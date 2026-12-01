@@ -1,0 +1,53 @@
+{
+  "theorem_31a_cpp": {
+    "gauge_fixed_oa_8_5_4_1_d4_count": 2880,
+    "exact_oa_8_5_4_1_d4_orbits_S5_wr_S4": 19,
+    "raw_oa_32_6_4_2_d4_completions": 742,
+    "exact_oa_32_6_4_2_d4_orbits_S6_wr_S4": 24,
+    "orbits6_extending_to_oa_128_7_4_3": 17,
+    "oa_128_7_4_3_d4_completions": 45,
+    "oa_128_7_4_3_f2_linear_count": 6,
+    "oa_128_7_4_3_genuinely_nonlinear_count": 39,
+    "max_candidate_128_slices_at_n8": 317,
+    "oa_512_8_4_4_d4_solutions": 0,
+    "exists_nonlinear_oa_512_8_4_4_with_d_H_ge_4": false,
+    "elapsed_sec": 63.8728
+  },
+  "nonlinear_oa128_witness_check": {
+    "min_hamming_distance": 4,
+    "exact_local_distance_enumerator": [
+      1,
+      0,
+      0,
+      0,
+      35,
+      42,
+      28,
+      22
+    ],
+    "is_f2_2_coset_linear": false,
+    "is_z4_coset_linear": false
+  },
+  "f2_linear_oa128_witness_check": {
+    "min_hamming_distance": 4,
+    "exact_local_distance_enumerator": [
+      1,
+      0,
+      0,
+      0,
+      35,
+      42,
+      28,
+      22
+    ],
+    "is_f2_2_coset_linear": true,
+    "is_z4_coset_linear": false
+  },
+  "corollary_31b_forced_min_distance_any_oa512": 3,
+  "theorem_32a_exact_qi_u64_fourier": {
+    "exact_qi_zero_error": true,
+    "checked_paulis_count": 4095,
+    "nonclifford_u64_g1_support_size": 3983,
+    "exact_denominator_sq": 167772160000
+  }
+}

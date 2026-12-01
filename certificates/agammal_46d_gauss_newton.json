@@ -1,0 +1,67 @@
+{
+  "subspace": "AGammaL(1, 8)_triv x K_16_triv (exact 16x16x16 K_16 block-diagonalized Gauss-Newton/TRF)",
+  "complex_dim": 46,
+  "real_projective_dim": 90,
+  "num_restarts": 8,
+  "best_35cut_purity_excess": 0.04994350577420523,
+  "stationary_gradient_norm": 9.462634777670844e-09,
+  "jacobian_rank_at_minimum": 90,
+  "runs": [
+    {
+      "seed": 700,
+      "purity_excess_35": 0.053583264433788566,
+      "grad_norm": 8.111851008417875e-09,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 701,
+      "purity_excess_35": 0.049999888556813255,
+      "grad_norm": 1.281604495602902e-08,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 702,
+      "purity_excess_35": 0.049943505774264554,
+      "grad_norm": 7.785375745894858e-09,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 703,
+      "purity_excess_35": 0.053583264436209276,
+      "grad_norm": 1.2735266012561486e-09,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 704,
+      "purity_excess_35": 0.049943505798817,
+      "grad_norm": 1.007655871920906e-09,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 705,
+      "purity_excess_35": 0.04994350577420523,
+      "grad_norm": 9.462634777670844e-09,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 706,
+      "purity_excess_35": 0.049943505846701625,
+      "grad_norm": 1.4404715226021696e-11,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    },
+    {
+      "seed": 707,
+      "purity_excess_35": 0.049943505805202584,
+      "grad_norm": 4.670452403176732e-10,
+      "jacobian_rank": 90,
+      "max_possible_real_dof": 90
+    }
+  ]
+}

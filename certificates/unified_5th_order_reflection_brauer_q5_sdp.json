@@ -1,0 +1,152 @@
+{
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "num_y": 9,
+    "num_q": 41,
+    "num_r": 562,
+    "psd_block_dims": [
+      [
+        "Ref_(5,)",
+        4
+      ],
+      [
+        "Ref_(4, 1)",
+        6
+      ],
+      [
+        "Ref_(3, 2)",
+        6
+      ],
+      [
+        "Ref_(3, 1, 1)",
+        4
+      ],
+      [
+        "Ref_(2, 2, 1)",
+        3
+      ],
+      [
+        "Ref_(2, 1, 1, 1)",
+        1
+      ],
+      [
+        "Pure5_Q[S5]",
+        48
+      ],
+      [
+        "Undiluted_B41",
+        48
+      ],
+      [
+        "Undiluted_B32",
+        48
+      ]
+    ],
+    "standalone": {
+      "lambda_star": 6.437300862524115e-05,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "num_vars": 613,
+      "num_eqs": 17,
+      "num_q5_ineqs": 844,
+      "num_psd_blocks": 9,
+      "elapsed_sec": 5.6281468868255615
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "num_y": 24,
+    "num_q": 855,
+    "num_r": 7292,
+    "psd_block_dims": [
+      [
+        "Ref_(7,)",
+        5
+      ],
+      [
+        "Ref_(6, 1)",
+        9
+      ],
+      [
+        "Ref_(5, 2)",
+        12
+      ],
+      [
+        "Ref_(5, 1, 1)",
+        7
+      ],
+      [
+        "Ref_(4, 3)",
+        10
+      ],
+      [
+        "Ref_(4, 2, 1)",
+        11
+      ],
+      [
+        "Ref_(4, 1, 1, 1)",
+        2
+      ],
+      [
+        "Ref_(3, 3, 1)",
+        6
+      ],
+      [
+        "Ref_(3, 2, 2)",
+        4
+      ],
+      [
+        "Ref_(3, 2, 1, 1)",
+        3
+      ],
+      [
+        "Ref_(2, 2, 2, 1)",
+        1
+      ],
+      [
+        "Pure5_Q[S5]",
+        48
+      ],
+      [
+        "Undiluted_B41",
+        48
+      ],
+      [
+        "Undiluted_B32",
+        48
+      ]
+    ],
+    "standalone": {
+      "lambda_star": 8.57066554187925e-06,
+      "status": "NumericalError",
+      "feasible": true,
+      "num_vars": 8172,
+      "num_eqs": 50,
+      "num_q5_ineqs": 1652,
+      "num_psd_blocks": 14,
+      "elapsed_sec": 88.2709481716156
+    },
+    "with_21_pauli": {
+      "lambda_star": 8.57066554187925e-06,
+      "status": "NumericalError",
+      "feasible": true,
+      "num_vars": 8172,
+      "num_eqs": 50,
+      "num_q5_ineqs": 1652,
+      "num_psd_blocks": 14,
+      "elapsed_sec": 88.4542989730835
+    },
+    "with_stab_pauli": {
+      "lambda_star": -6.47390988627246e-06,
+      "status": "InsufficientProgress",
+      "feasible": false,
+      "num_vars": 8172,
+      "num_eqs": 53,
+      "num_q5_ineqs": 1652,
+      "num_psd_blocks": 14,
+      "elapsed_sec": 91.54578995704651
+    }
+  }
+}

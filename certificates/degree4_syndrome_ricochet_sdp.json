@@ -1,0 +1,34 @@
+{
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "num_y": 9,
+    "num_q": 0,
+    "standalone": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 39
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "num_y": 24,
+    "num_q": 0,
+    "standalone": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 166
+    },
+    "with_21_pauli": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 0
+    },
+    "with_stab_pauli": {
+      "sat": true,
+      "z3_status": "sat",
+      "unique_eqs": 0
+    }
+  }
+}

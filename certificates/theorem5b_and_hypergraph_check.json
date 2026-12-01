@@ -1,0 +1,187 @@
+{
+  "theorem5b_k16_nontrivial_exclusion": {
+    "C8": {
+      "has_2_4_involution": true,
+      "involution": [
+        4,
+        5,
+        6,
+        7,
+        0,
+        1,
+        2,
+        3
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "D8": {
+      "has_2_4_involution": true,
+      "involution": [
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "Q8": {
+      "has_2_4_involution": true,
+      "involution": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "E8": {
+      "has_2_4_involution": true,
+      "involution": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "AGL(1,8)": {
+      "has_2_4_involution": true,
+      "involution": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "AGammaL(1,8)": {
+      "has_2_4_involution": true,
+      "involution": [
+        1,
+        0,
+        3,
+        2,
+        5,
+        4,
+        7,
+        6
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "PSL(2,7)": {
+      "has_2_4_involution": true,
+      "involution": [
+        7,
+        6,
+        3,
+        2,
+        5,
+        4,
+        1,
+        0
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    },
+    "PGL(2,7)": {
+      "has_2_4_involution": true,
+      "involution": [
+        7,
+        6,
+        3,
+        2,
+        5,
+        4,
+        1,
+        0
+      ],
+      "obstructing_cut_A": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "max_rank_with_Z1x8_minus1": 240,
+      "max_rank_with_full_nontrivial_K16": 232,
+      "all_15_nontrivial_K16_sectors_excluded": true
+    }
+  },
+  "circulant_cubic_hypergraph_enumeration": {
+    "num_c8_orbits_2edges": 4,
+    "num_c8_orbits_3edges": 7,
+    "total_circulant_cubic_f4_hypergraph_states_checked": 2047,
+    "exact_ame84_survivors": 0,
+    "min_unitarity_linf_error_on_cut_0123": 0.0
+  }
+}

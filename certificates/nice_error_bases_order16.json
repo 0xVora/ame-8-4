@@ -1,0 +1,172 @@
+{
+  "groups_of_order_16": [
+    {
+      "name": "C16",
+      "is_abelian": true,
+      "exponent": 16,
+      "num_order_dividing_2": 2,
+      "is_central_type": false
+    },
+    {
+      "name": "C8 x C2",
+      "is_abelian": true,
+      "exponent": 8,
+      "num_order_dividing_2": 4,
+      "is_central_type": false
+    },
+    {
+      "name": "C4 x C4",
+      "is_abelian": true,
+      "exponent": 4,
+      "num_order_dividing_2": 4,
+      "is_central_type": true
+    },
+    {
+      "name": "C4 x C2 x C2",
+      "is_abelian": true,
+      "exponent": 4,
+      "num_order_dividing_2": 8,
+      "is_central_type": false
+    },
+    {
+      "name": "C2^4",
+      "is_abelian": true,
+      "exponent": 2,
+      "num_order_dividing_2": 16,
+      "is_central_type": true
+    },
+    {
+      "name": "D16",
+      "is_abelian": false,
+      "exponent": 8,
+      "num_order_dividing_2": 10,
+      "is_central_type": false
+    },
+    {
+      "name": "SD16",
+      "is_abelian": false,
+      "exponent": 8,
+      "num_order_dividing_2": 6,
+      "is_central_type": false
+    },
+    {
+      "name": "M16",
+      "is_abelian": false,
+      "exponent": 8,
+      "num_order_dividing_2": 4,
+      "is_central_type": false
+    },
+    {
+      "name": "Q16",
+      "is_abelian": false,
+      "exponent": 8,
+      "num_order_dividing_2": 2,
+      "is_central_type": false
+    },
+    {
+      "name": "D8 x C2",
+      "is_abelian": false,
+      "exponent": 4,
+      "num_order_dividing_2": 12,
+      "is_central_type": true
+    },
+    {
+      "name": "Q8 x C2",
+      "is_abelian": false,
+      "exponent": 4,
+      "num_order_dividing_2": 4,
+      "is_central_type": false
+    },
+    {
+      "name": "C4 o D8",
+      "is_abelian": false,
+      "exponent": 4,
+      "num_order_dividing_2": 8,
+      "is_central_type": false
+    },
+    {
+      "name": "C4 : C4",
+      "is_abelian": false,
+      "exponent": 4,
+      "num_order_dividing_2": 4,
+      "is_central_type": false
+    },
+    {
+      "name": "(C4 x C2) : C2",
+      "is_abelian": false,
+      "exponent": 4,
+      "num_order_dividing_2": 8,
+      "is_central_type": true
+    }
+  ],
+  "central_type_lagrangian_structure": {
+    "C4 x C4": {
+      "num_lagrangian_subgroups": 7,
+      "num_C2xC2_lagrangians": 1,
+      "num_C4_lagrangians": 6,
+      "union_of_C2xC2_elements": [
+        0,
+        2,
+        8,
+        10
+      ]
+    },
+    "C2^4": {
+      "num_lagrangian_subgroups": 15,
+      "num_C2xC2_lagrangians": 15,
+      "num_C4_lagrangians": 0,
+      "union_of_C2xC2_elements": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "D8 x C2": {
+      "num_lagrangian_subgroups": 7,
+      "num_C2xC2_lagrangians": 5,
+      "num_C4_lagrangians": 2,
+      "union_of_C2xC2_elements": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15
+      ]
+    },
+    "(C4 x C2) : C2": {
+      "num_lagrangian_subgroups": 7,
+      "num_C2xC2_lagrangians": 3,
+      "num_C4_lagrangians": 4,
+      "union_of_C2xC2_elements": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  }
+}

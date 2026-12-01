@@ -1,0 +1,35 @@
+{
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "standalone": {
+      "z3_sat": true,
+      "status": "sat",
+      "elapsed_sec": 5.372390031814575
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "standalone": {
+      "z3_sat": true,
+      "status": "sat",
+      "elapsed_sec": 189.13685393333435
+    },
+    "with_21_pauli": {
+      "z3_sat": true,
+      "status": "sat",
+      "elapsed_sec": 211.20967602729797
+    },
+    "with_stab_pauli": {
+      "z3_sat": true,
+      "status": "sat",
+      "elapsed_sec": 470.29626417160034
+    },
+    "with_gen_pauli": {
+      "z3_sat": true,
+      "status": "sat",
+      "elapsed_sec": 702.7414391040802
+    }
+  }
+}

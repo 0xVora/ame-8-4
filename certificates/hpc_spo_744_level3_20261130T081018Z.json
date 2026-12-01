@@ -1,0 +1,25 @@
+{
+  "level": 3,
+  "n": 7,
+  "K": 4,
+  "delta": 4,
+  "D": 4,
+  "solver": "mosek",
+  "status": "solsta.optimal",
+  "lam_opt": 7.219742283587263e-14,
+  "feasible": true,
+  "n_surviving_tuples": 1726669,
+  "n_s4_vars": 91295,
+  "stats": {
+    "n_vars": 91296,
+    "n_eq": 224,
+    "n_ineq": 69,
+    "n_psd_blocks": 142,
+    "max_psd_dim": 33,
+    "psd_tri_rows": 3552,
+    "nnz_total": 500134
+  },
+  "build_s": 123.37,
+  "wall_s": 126.58,
+  "peak_rss_mb": 2236.65
+}

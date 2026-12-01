@@ -1,0 +1,30 @@
+{
+  "coset_switching_512": {},
+  "brickwall_u16_12gates": {
+    "best_excess": 0.03906250001659489,
+    "runs": [
+      {
+        "seed": 0,
+        "init_sigma": 0.05,
+        "final_excess": 0.03906250001659489,
+        "grad_norm": 9.96631320576913e-09,
+        "nit": 78
+      },
+      {
+        "seed": 1,
+        "init_sigma": 0.35,
+        "final_excess": 0.12106010234115124,
+        "grad_norm": 0.0002672378126016766,
+        "nit": 90
+      },
+      {
+        "seed": 2,
+        "init_sigma": 1.2,
+        "final_excess": 0.12196859768397622,
+        "grad_norm": 0.00039078916707165404,
+        "nit": 90
+      }
+    ]
+  },
+  "elapsed_sec": 176.7014639377594
+}

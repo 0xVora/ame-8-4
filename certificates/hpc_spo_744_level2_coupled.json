@@ -1,0 +1,30 @@
+{
+  "level": 2,
+  "n": 7,
+  "K": 4,
+  "delta": 4,
+  "D": 4,
+  "include_nonaligned": true,
+  "include_so6_plucker": true,
+  "solver": "mosek_acc",
+  "status": "solsta.optimal",
+  "lam_opt": -3.809386693323253e-09,
+  "feasible": true,
+  "n_spo_vars": 6354,
+  "n_so6_yq_vars": 879,
+  "rk_eq": 25,
+  "stats": {
+    "n_vars": 7234,
+    "n_eq": 25,
+    "n_ineq": 204,
+    "n_psd_blocks": 1027,
+    "max_psd_dim": 72,
+    "psd_tri_rows": 144530,
+    "nnz_total": 9023479
+  },
+  "build_s": 97.45,
+  "wall_s": 748.96,
+  "peak_rss_mb": 17513.57,
+  "so6_cut44_scaled_purity": 5.92195251,
+  "so6_pfaffian_scaled_q1": 30.66734744
+}

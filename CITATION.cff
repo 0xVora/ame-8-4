@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these proofs, exact rational certificates, HPC benchmarks, or constructions in your research, please cite this repository."
+title: "On the Existence of AME(8, 4) Pure Quantum States and ((8, 1, 5))_4 Quantum MDS Codes: Algebraic Obstructions, Certified SDP Bounds, and Cloud-Scale Feasibility Barriers"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/0xVora/ame-8-4"
+abstract: "Companion research repository for IQOQI Open Quantum Problem #35 (existence of AME(8, 4) pure states / pure ((8, 1, 5))_4 quantum MDS codes). Includes 26 independently reproducible zero-floating-point verification suites (Theorems 1-34 and exact rational continuous overlap bounds for AME(8, 4) and AME(7, 4)), 97 machine-readable exact rational and MOSEK 11.2.9 certificates, symbolic almost-4-unitary constructions, and large-scale cloud HPC benchmarks up to 1.30M-variable 3-copy KKT-PPT and 555k-variable Level-3+ State Polynomial Optimization SDPs."
+authors:
+  - alias: "0xVora"
+    name: "0xVora"
+keywords:
+  - quantum information theory
+  - absolutely maximally entangled states
+  - open quantum problems
+  - quantum error-correcting codes
+  - quantum MDS codes
+  - multi-unitary tensors
+  - semidefinite programming
+  - rational certificates
+  - orthogonal arrays
+  - computer-assisted proof

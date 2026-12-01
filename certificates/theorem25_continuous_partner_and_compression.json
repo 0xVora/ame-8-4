@@ -1,0 +1,46 @@
+{
+  "theorems_25a_25b": {
+    "exact_zi_ket_checks": 120,
+    "exact_zi_zero_error": true,
+    "haar_nonclifford_err": 3.197442310920451e-14
+  },
+  "theorem_25c": {
+    "k5_orbits": [
+      {
+        "orbit_idx": 0,
+        "m2_count": 150,
+        "m2_f2_rank": 12,
+        "min_bell_eigenvalue": -10,
+        "kyfan_45_min_sum": -450,
+        "eig_minus10_equals_vp23": true,
+        "num_vp23": 2004
+      },
+      {
+        "orbit_idx": 1,
+        "m2_count": 150,
+        "m2_f2_rank": 12,
+        "min_bell_eigenvalue": -10,
+        "kyfan_45_min_sum": -450,
+        "eig_minus10_equals_vp23": true,
+        "num_vp23": 2028
+      },
+      {
+        "orbit_idx": 2,
+        "m2_count": 150,
+        "m2_f2_rank": 12,
+        "min_bell_eigenvalue": -10,
+        "kyfan_45_min_sum": -450,
+        "eig_minus10_equals_vp23": true,
+        "num_vp23": 1980
+      }
+    ],
+    "f2_15_a8_zero_macwilliams_feasible": {
+      "7": true,
+      "8": false,
+      "9": false,
+      "10": false,
+      "11": false
+    },
+    "sharp_max_dim_a8_zero_f2_15": 7
+  }
+}

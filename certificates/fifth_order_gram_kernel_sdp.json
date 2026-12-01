@@ -1,0 +1,44 @@
+{
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "num_y": 9,
+    "num_q": 29,
+    "num_r": 280,
+    "standalone": {
+      "lambda_star": 0.11718749062013568,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "num_vars": 319,
+      "num_eqs": 202
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "num_y": 24,
+    "num_q": 348,
+    "num_r": 1258,
+    "standalone": {
+      "lambda_star": 0.11718749872975562,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "num_vars": 1631,
+      "num_eqs": 635
+    },
+    "with_21_pauli": {
+      "lambda_star": 0.1171874987297553,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "num_vars": 1631,
+      "num_eqs": 656
+    },
+    "with_stab_pauli": {
+      "lambda_star": 0.11718749873008816,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "num_vars": 1631,
+      "num_eqs": 659
+    }
+  }
+}

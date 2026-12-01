@@ -1,0 +1,12 @@
+{
+  "exists": false,
+  "elapsed_sec": 0.1224677562713623,
+  "num_valid_cosets": 176,
+  "num_valid_planes": 960,
+  "num_p0_orbits_under_S5_Z2_5": 1,
+  "p0_orbit_sizes": [
+    960
+  ],
+  "total_p0_p1_pairs_checked": 8,
+  "solutions": []
+}

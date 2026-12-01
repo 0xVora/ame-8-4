@@ -1,0 +1,64 @@
+{
+  "mps_batched_riemannian": {
+    "device": "mps",
+    "batch_size": 8,
+    "adam_steps": 250,
+    "elapsed_sec": 59.78026103973389,
+    "best_trajectory": 4,
+    "best_purity_excess_float64": 0.07767271937251954,
+    "trajectories": [
+      {
+        "trajectory": 0,
+        "purity_excess": 0.07769910062831019,
+        "max_sv_err": 0.0624649613099079
+      },
+      {
+        "trajectory": 1,
+        "purity_excess": 0.07768051423618529,
+        "max_sv_err": 0.06240379884052641
+      },
+      {
+        "trajectory": 2,
+        "purity_excess": 0.07768379144036254,
+        "max_sv_err": 0.06245913512241212
+      },
+      {
+        "trajectory": 3,
+        "purity_excess": 0.07770056314411056,
+        "max_sv_err": 0.06248755951768948
+      },
+      {
+        "trajectory": 4,
+        "purity_excess": 0.07767271937251954,
+        "max_sv_err": 0.06246741468057066
+      },
+      {
+        "trajectory": 5,
+        "purity_excess": 0.0776951743324939,
+        "max_sv_err": 0.062458883036791965
+      },
+      {
+        "trajectory": 6,
+        "purity_excess": 0.07778787462097313,
+        "max_sv_err": 0.06244858405147179
+      },
+      {
+        "trajectory": 7,
+        "purity_excess": 0.07771641067111701,
+        "max_sv_err": 0.06245922052132427
+      }
+    ]
+  },
+  "cpp_candidate_lbfgs_polish": {
+    "initial_cpp_rrr_ap_purity_excess": 0.0924760020253929,
+    "post_lbfgs_float64_purity_excess": 0.07321460454006977,
+    "riemannian_gradient_norm": 0.0007519546725441506,
+    "mean_4party_purity": 0.0059980958440019935,
+    "ideal_ame84_4party_purity": 0.00390625,
+    "min_cut_purity": 0.00597231970737499,
+    "max_cut_purity": 0.006015905354724343,
+    "min_singular_value_across_all_35_cuts": 4.704250988006721e-05,
+    "max_singular_value_across_all_35_cuts": 0.10061650294762596,
+    "ideal_singular_value": 0.0625
+  }
+}

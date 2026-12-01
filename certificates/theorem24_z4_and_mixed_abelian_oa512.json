@@ -1,0 +1,218 @@
+{
+  "theorem24a_mixed_abelian_oa512": {
+    "by_a_z4": {
+      "1": {
+        "a_z4": 1,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 0,
+            "status": "unsat",
+            "elapsed_sec": 1.638913869857788
+          },
+          {
+            "c_z4": 1,
+            "status": "unsat",
+            "elapsed_sec": 0.001428842544555664
+          }
+        ],
+        "elapsed_sec": 1.7007861137390137
+      },
+      "2": {
+        "a_z4": 2,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 0,
+            "status": "unsat",
+            "elapsed_sec": 0.012057065963745117
+          },
+          {
+            "c_z4": 1,
+            "status": "unsat",
+            "elapsed_sec": 0.0012590885162353516
+          },
+          {
+            "c_z4": 2,
+            "status": "unsat",
+            "elapsed_sec": 0.00039076805114746094
+          }
+        ],
+        "elapsed_sec": 0.09810137748718262
+      },
+      "3": {
+        "a_z4": 3,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 0,
+            "status": "unsat",
+            "elapsed_sec": 0.011956930160522461
+          },
+          {
+            "c_z4": 1,
+            "status": "unsat",
+            "elapsed_sec": 0.0012378692626953125
+          },
+          {
+            "c_z4": 2,
+            "status": "unsat",
+            "elapsed_sec": 0.00035190582275390625
+          },
+          {
+            "c_z4": 3,
+            "status": "unsat",
+            "elapsed_sec": 0.00013017654418945312
+          }
+        ],
+        "elapsed_sec": 0.12007617950439453
+      },
+      "4": {
+        "a_z4": 4,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 0,
+            "status": "unsat",
+            "elapsed_sec": 0.011534929275512695
+          },
+          {
+            "c_z4": 1,
+            "status": "unsat",
+            "elapsed_sec": 0.001280069351196289
+          },
+          {
+            "c_z4": 2,
+            "status": "unsat",
+            "elapsed_sec": 0.00037407875061035156
+          },
+          {
+            "c_z4": 3,
+            "status": "unsat",
+            "elapsed_sec": 0.00015306472778320312
+          }
+        ],
+        "elapsed_sec": 0.12790799140930176
+      },
+      "5": {
+        "a_z4": 5,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 0,
+            "status": "unsat",
+            "elapsed_sec": 0.012132883071899414
+          },
+          {
+            "c_z4": 1,
+            "status": "unsat",
+            "elapsed_sec": 0.00989389419555664
+          },
+          {
+            "c_z4": 2,
+            "status": "unsat",
+            "elapsed_sec": 0.00037980079650878906
+          },
+          {
+            "c_z4": 3,
+            "status": "unsat",
+            "elapsed_sec": 0.00016689300537109375
+          }
+        ],
+        "elapsed_sec": 0.14732599258422852
+      },
+      "6": {
+        "a_z4": 6,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 1,
+            "status": "unsat",
+            "elapsed_sec": 0.009829998016357422
+          },
+          {
+            "c_z4": 2,
+            "status": "unsat",
+            "elapsed_sec": 0.00857686996459961
+          },
+          {
+            "c_z4": 3,
+            "status": "unsat",
+            "elapsed_sec": 0.00015687942504882812
+          }
+        ],
+        "elapsed_sec": 0.12367939949035645
+      },
+      "7": {
+        "a_z4": 7,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 2,
+            "status": "unsat",
+            "elapsed_sec": 0.010200023651123047
+          },
+          {
+            "c_z4": 3,
+            "status": "unsat",
+            "elapsed_sec": 0.008700847625732422
+          }
+        ],
+        "elapsed_sec": 0.0950169563293457
+      },
+      "8": {
+        "a_z4": 8,
+        "exists": false,
+        "cases": [
+          {
+            "c_z4": 3,
+            "status": "unsat",
+            "elapsed_sec": 0.008807897567749023
+          }
+        ],
+        "elapsed_sec": 0.0497441291809082
+      }
+    },
+    "any_exists": false,
+    "elapsed_sec": 2.4629781246185303
+  },
+  "theorem24b_sharp_z4_oa4096_and_frattini": {
+    "max_dim_binary_d5_len8": 2,
+    "max_size_z4_dual_d5": 16,
+    "sharp_min_runs_z4_linear_oa_strength4": 4096,
+    "explicit_d16_generator_z4": [
+      [
+        1,
+        0,
+        3,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3
+      ]
+    ],
+    "explicit_d16_weight_enumerator": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      4,
+      5,
+      2,
+      4
+    ],
+    "octacode_all_14_wt4_in_frattini_2O8": true
+  }
+}

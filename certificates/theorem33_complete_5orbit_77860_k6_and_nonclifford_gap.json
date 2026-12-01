@@ -1,0 +1,187 @@
+{
+  "theorem_33a_five_orbits": [
+    {
+      "orbit_idx": 0,
+      "rep": [
+        0,
+        0,
+        0,
+        6,
+        8
+      ],
+      "multiset_size": 168,
+      "dup_J": true,
+      "num_vp23": 1980,
+      "eig_minus10_equals_vp23": true
+    },
+    {
+      "orbit_idx": 1,
+      "rep": [
+        0,
+        0,
+        1,
+        6,
+        9
+      ],
+      "multiset_size": 840,
+      "dup_J": true,
+      "num_vp23": 2028,
+      "eig_minus10_equals_vp23": true
+    },
+    {
+      "orbit_idx": 2,
+      "rep": [
+        0,
+        0,
+        1,
+        12,
+        18
+      ],
+      "multiset_size": 560,
+      "dup_J": true,
+      "num_vp23": 2004,
+      "eig_minus10_equals_vp23": true
+    },
+    {
+      "orbit_idx": 3,
+      "rep": [
+        0,
+        1,
+        2,
+        4,
+        11
+      ],
+      "multiset_size": 840,
+      "dup_J": false,
+      "num_vp23": 2028,
+      "eig_minus10_equals_vp23": true
+    },
+    {
+      "orbit_idx": 4,
+      "rep": [
+        0,
+        1,
+        6,
+        12,
+        23
+      ],
+      "multiset_size": 672,
+      "dup_J": false,
+      "num_vp23": 2040,
+      "eig_minus10_equals_vp23": true
+    }
+  ],
+  "theorem_33b_complete_77860_k6_u16_summary": {
+    "total_5multisets_in_A4_inv": 3080,
+    "total_canonical_k6_subspaces_all_5_orbits": 77860,
+    "dup_J_true_k6_subspaces": 31738,
+    "dup_J_false_k6_subspaces": 46122,
+    "kyfan_w0_killed_count": 57193,
+    "z3_2wall_farkas_refuted_count": 20667,
+    "k7_extensions_count": 0,
+    "continuous_u16_ame84_survivors": 0,
+    "orbit_breakdown": [
+      {
+        "orbit_idx": 0,
+        "multiset_size": 168,
+        "dup_J": true,
+        "rep": [
+          0,
+          0,
+          0,
+          6,
+          8
+        ],
+        "num_vp23": 1980,
+        "aut_order": 240,
+        "k6_v1_count": 2383,
+        "z3_2wall_tested": 594,
+        "k7_count": 0,
+        "u16_survivors": 0
+      },
+      {
+        "orbit_idx": 1,
+        "multiset_size": 840,
+        "dup_J": true,
+        "rep": [
+          0,
+          0,
+          1,
+          6,
+          9
+        ],
+        "num_vp23": 2028,
+        "aut_order": 24,
+        "k6_v1_count": 18776,
+        "z3_2wall_tested": 5731,
+        "k7_count": 0,
+        "u16_survivors": 0
+      },
+      {
+        "orbit_idx": 2,
+        "multiset_size": 560,
+        "dup_J": true,
+        "rep": [
+          0,
+          0,
+          1,
+          12,
+          18
+        ],
+        "num_vp23": 2004,
+        "aut_order": 36,
+        "k6_v1_count": 10579,
+        "z3_2wall_tested": 1966,
+        "k7_count": 0,
+        "u16_survivors": 0
+      },
+      {
+        "orbit_idx": 3,
+        "multiset_size": 840,
+        "dup_J": false,
+        "rep": [
+          0,
+          1,
+          2,
+          4,
+          11
+        ],
+        "num_vp23": 2028,
+        "aut_order": 12,
+        "k6_v1_count": 19770,
+        "z3_2wall_tested": 3886,
+        "k7_count": 0,
+        "u16_survivors": 0
+      },
+      {
+        "orbit_idx": 4,
+        "multiset_size": 672,
+        "dup_J": false,
+        "rep": [
+          0,
+          1,
+          6,
+          12,
+          23
+        ],
+        "num_vp23": 2040,
+        "aut_order": 6,
+        "k6_v1_count": 26352,
+        "z3_2wall_tested": 8490,
+        "k7_count": 0,
+        "u16_survivors": 0
+      }
+    ]
+  },
+  "theorem_33c_nonclifford_u64_separation": {
+    "exact_z_flat_3ququart_marginals": 56,
+    "good_4uniform_5subsets_count": 32,
+    "realized_k5_orbits_vp23": [
+      2028,
+      2040
+    ],
+    "clifford_u64_lower_bound_excess": "7/256",
+    "nonclifford_u64_achieved_excess": "3/256",
+    "strict_nonclifford_advantage_verified": true
+  }
+}

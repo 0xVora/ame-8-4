@@ -1,0 +1,50 @@
+{
+  "repeated_row_contradiction_n2": -168,
+  "oa512_len6_benchmark_zero_error": true,
+  "num_canonical_vars": 136,
+  "initial_indep_eqs": 103,
+  "forced_zero_count": 46,
+  "A1_forced_zero": true,
+  "A2_forced_zero": true,
+  "min_pairwise_hamming_distance_any_oa512": 3,
+  "final_indep_eqs_after_facial": 123,
+  "remaining_free_rational_vars": 13,
+  "exact_rational_A_w_bounds": {
+    "0": [
+      "1",
+      "1"
+    ],
+    "1": [
+      "0",
+      "0"
+    ],
+    "2": [
+      "0",
+      "0"
+    ],
+    "3": [
+      "0",
+      "66625/17079"
+    ],
+    "4": [
+      "862405/17079",
+      "70"
+    ],
+    "5": [
+      "112",
+      "2579098/17079"
+    ],
+    "6": [
+      "1246598/17079",
+      "112"
+    ],
+    "7": [
+      "176",
+      "3339029/17079"
+    ],
+    "8": [
+      "633614/17079",
+      "41"
+    ]
+  }
+}

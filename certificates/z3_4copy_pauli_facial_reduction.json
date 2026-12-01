@@ -1,0 +1,58 @@
+{
+  "ame64_gen": {
+    "n": 6,
+    "D": 4,
+    "stab": false,
+    "z3_sat": true,
+    "indep_eqs_before_facial": 162,
+    "free_vars_before_facial": 38,
+    "forced_zero_inequalities": 0,
+    "indep_eqs_after_facial": 162,
+    "free_vars_after_facial": 38,
+    "abelian_stabilizer_check": null
+  },
+  "ame64_stab": {
+    "n": 6,
+    "D": 4,
+    "stab": true,
+    "z3_sat": true,
+    "indep_eqs_before_facial": 196,
+    "free_vars_before_facial": 4,
+    "forced_zero_inequalities": 0,
+    "indep_eqs_after_facial": 196,
+    "free_vars_after_facial": 4,
+    "abelian_stabilizer_check": {
+      "consistent_linear_Q": true,
+      "indep_eqs": 198,
+      "free_vars": 2
+    }
+  },
+  "ame84_stab": {
+    "n": 8,
+    "D": 4,
+    "stab": true,
+    "z3_sat": true,
+    "indep_eqs_before_facial": 532,
+    "free_vars_before_facial": 11,
+    "forced_zero_inequalities": 126,
+    "indep_eqs_after_facial": 537,
+    "free_vars_after_facial": 6,
+    "abelian_stabilizer_check": {
+      "consistent_linear_Q": true,
+      "indep_eqs": 540,
+      "free_vars": 3
+    }
+  },
+  "ame84_gen": {
+    "n": 8,
+    "D": 4,
+    "stab": false,
+    "z3_sat": true,
+    "indep_eqs_before_facial": 444,
+    "free_vars_before_facial": 99,
+    "forced_zero_inequalities": 0,
+    "indep_eqs_after_facial": 444,
+    "free_vars_after_facial": 99,
+    "abelian_stabilizer_check": null
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "pullback_theorem": {
+    "1": {
+      "exists": true,
+      "dim": 0,
+      "basis": []
+    },
+    "2": {
+      "exists": true,
+      "k_bits": 3,
+      "forbidden_wt": 2,
+      "target_dim": 1,
+      "generator": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "elapsed_sec": 0.003866910934448242
+    },
+    "3": {
+      "exists": false,
+      "k_bits": 7,
+      "forbidden_wt": 4,
+      "target_dim": 4,
+      "elapsed_sec": 0.006579875946044922
+    },
+    "4": {
+      "exists": false,
+      "k_bits": 15,
+      "forbidden_wt": 8,
+      "target_dim": 11,
+      "elapsed_sec": 7.284101247787476
+    }
+  },
+  "z3_8coset_search": {
+    "v6_trials": [
+      {
+        "tag": "Code0_34of35_V6_0",
+        "num_wt_le4_in_V6_perp": 96,
+        "z3_status": "unsat",
+        "elapsed_sec": 6.429062128067017
+      },
+      {
+        "tag": "Code0_34of35_V6_1",
+        "num_wt_le4_in_V6_perp": 92,
+        "z3_status": "unsat",
+        "elapsed_sec": 0.0548248291015625
+      },
+      {
+        "tag": "Code0_34of35_V6_2",
+        "num_wt_le4_in_V6_perp": 94,
+        "z3_status": "unsat",
+        "elapsed_sec": 0.12387394905090332
+      },
+      {
+        "tag": "Code_32of35_V6_0",
+        "num_wt_le4_in_V6_perp": 108,
+        "z3_status": "unsat",
+        "elapsed_sec": 3.5852911472320557
+      },
+      {
+        "tag": "Code_32of35_V6_1",
+        "num_wt_le4_in_V6_perp": 98,
+        "z3_status": "unsat",
+        "elapsed_sec": 0.05862712860107422
+      },
+      {
+        "tag": "Code_32of35_V6_2",
+        "num_wt_le4_in_V6_perp": 102,
+        "z3_status": "unsat",
+        "elapsed_sec": 0.8784759044647217
+      }
+    ],
+    "elapsed_sec": 12.444195747375488
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "theorem_26a": {
+    "k4_unique_M_enumerator": [
+      "16",
+      "0",
+      "0",
+      "0",
+      "0",
+      "5040",
+      "18480",
+      "42000"
+    ],
+    "circulant_ame74_row": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1
+    ],
+    "syndrome_ball_sizes_k0_to_k3": [
+      1,
+      106,
+      4537,
+      16384
+    ],
+    "covering_radius_at_most_3": true
+  },
+  "theorem_26b": {
+    "unique_W_D13": [
+      1,
+      0,
+      0,
+      0,
+      35,
+      546,
+      2380,
+      5230
+    ],
+    "unique_W_D15": [
+      1,
+      0,
+      0,
+      0,
+      245,
+      1932,
+      9730,
+      20860
+    ],
+    "forced_shortening_dim": 9,
+    "z7_cyclic_candidates_checked": 5917,
+    "z7_cyclic_solutions": 0
+  }
+}

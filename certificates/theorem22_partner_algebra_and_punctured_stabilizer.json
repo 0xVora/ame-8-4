@@ -1,0 +1,74 @@
+{
+  "theorem_22a": {
+    "checked_pairs": 60,
+    "max_involution_err": 1.9985098616016032e-15,
+    "max_homomorphism_err": 1.4432899320127035e-15
+  },
+  "theorem_22b": {
+    "k5_exists": true,
+    "k6_exists": true,
+    "k6_canonical_subspace_count": 32045,
+    "sample_k6_code": {
+      "v0_basis": [
+        20753,
+        17474,
+        10884,
+        34856
+      ],
+      "v1_basis": [
+        4386,
+        8758,
+        18409,
+        48817
+      ]
+    },
+    "k7_exists": false,
+    "k7_count": 0,
+    "k8_exists": false,
+    "orbit_details": [
+      {
+        "orbit_idx": 0,
+        "triple": [
+          0,
+          6,
+          8
+        ],
+        "aut_v0_order": 36,
+        "num_cands1": 2004,
+        "num_b0_orbits": 63,
+        "num_v1_k6_subspaces": 10818,
+        "max_valid_u2_for_k7": 90,
+        "num_v2_k7_subspaces": 0
+      },
+      {
+        "orbit_idx": 1,
+        "triple": [
+          0,
+          7,
+          9
+        ],
+        "aut_v0_order": 24,
+        "num_cands1": 2028,
+        "num_b0_orbits": 89,
+        "num_v1_k6_subspaces": 18844,
+        "max_valid_u2_for_k7": 78,
+        "num_v2_k7_subspaces": 0
+      },
+      {
+        "orbit_idx": 2,
+        "triple": [
+          1,
+          12,
+          18
+        ],
+        "aut_v0_order": 240,
+        "num_cands1": 1980,
+        "num_b0_orbits": 11,
+        "num_v1_k6_subspaces": 2383,
+        "max_valid_u2_for_k7": 60,
+        "num_v2_k7_subspaces": 0
+      }
+    ],
+    "elapsed_sec": 45.48112106323242
+  }
+}

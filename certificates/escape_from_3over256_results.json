@@ -1,0 +1,59 @@
+{
+  "baseline_32of35_grad_norm_in_C65536": 2.355138688025663e-16,
+  "dense_C65536_perturbations": [
+    {
+      "seed": 0,
+      "eps": 0.001,
+      "final_excess": 0.01171875000000086,
+      "grad_norm": 1.618666761781003e-08,
+      "min_sv_35cuts": 9.073699111269548e-12,
+      "eff_support": 512,
+      "nit": 14
+    },
+    {
+      "seed": 1,
+      "eps": 0.01,
+      "final_excess": 0.011718750000000338,
+      "grad_norm": 2.4281473328090942e-08,
+      "min_sv_35cuts": 5.675637224047035e-13,
+      "eff_support": 512,
+      "nit": 18
+    },
+    {
+      "seed": 2,
+      "eps": 0.05,
+      "final_excess": 0.011718750000017309,
+      "grad_norm": 1.2113818971711333e-08,
+      "min_sv_35cuts": 3.5070523194271653e-12,
+      "eff_support": 512,
+      "nit": 21
+    },
+    {
+      "seed": 3,
+      "eps": 0.15,
+      "final_excess": 0.011718750000002167,
+      "grad_norm": 4.962623511546657e-09,
+      "min_sv_35cuts": 1.7139101398215876e-12,
+      "eff_support": 512,
+      "nit": 22
+    }
+  ],
+  "all28_u16_circuit_runs": [
+    {
+      "seed": 0,
+      "sigma": 0.02,
+      "final_excess": 0.011718750000001,
+      "grad_norm": 5.652421124239294e-10,
+      "nit": 15
+    },
+    {
+      "seed": 1,
+      "sigma": 0.12,
+      "final_excess": 0.11466984631299632,
+      "grad_norm": 0.000321066918603981,
+      "nit": 65
+    }
+  ],
+  "global_min_found": 0.011718750000000338,
+  "elapsed_sec": 17.981786012649536
+}

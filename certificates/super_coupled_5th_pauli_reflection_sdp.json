@@ -1,0 +1,46 @@
+{
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "general": {
+      "indep_exact_rational_eqs": 178,
+      "total_raw_vars": 701,
+      "free_vars": 523,
+      "lambda_star": 2.3411925919155583e-14,
+      "status": "Solved",
+      "feasible": true,
+      "elapsed_sec": 8.541783809661865
+    },
+    "abelian_stabilizer": {
+      "indep_exact_rational_eqs": 214,
+      "total_raw_vars": 701,
+      "free_vars": 487,
+      "lambda_star": 1.0536651665445253e-14,
+      "status": "Solved",
+      "feasible": true,
+      "elapsed_sec": 8.124706029891968
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "general": {
+      "indep_exact_rational_eqs": 486,
+      "total_raw_vars": 7915,
+      "free_vars": 7429,
+      "lambda_star": 1.2841324416484915e-11,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "elapsed_sec": 916.2384588718414
+    },
+    "abelian_stabilizer": {
+      "indep_exact_rational_eqs": 582,
+      "total_raw_vars": 7915,
+      "free_vars": 7333,
+      "lambda_star": 1.4727344504791126e-11,
+      "status": "AlmostSolved",
+      "feasible": true,
+      "elapsed_sec": 1791.661563873291
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "theorem1_oa_bounds": {
+    "n=5": {
+      "n": 5,
+      "oa_parameters": "OA(256, 5, 4, 4)",
+      "exact_distance_distribution": [
+        1,
+        0,
+        30,
+        60,
+        105,
+        60
+      ],
+      "all_nonnegative": true,
+      "negative_entries": []
+    },
+    "n=6": {
+      "n": 6,
+      "oa_parameters": "OA(256, 6, 4, 4)",
+      "exact_distance_distribution": [
+        1,
+        0,
+        0,
+        60,
+        45,
+        108,
+        42
+      ],
+      "all_nonnegative": true,
+      "negative_entries": []
+    },
+    "n=7": {
+      "n": 7,
+      "oa_parameters": "OA(256, 7, 4, 4)",
+      "exact_distance_distribution": [
+        1,
+        0,
+        0,
+        0,
+        105,
+        0,
+        126,
+        24
+      ],
+      "all_nonnegative": true,
+      "negative_entries": []
+    },
+    "n=8": {
+      "n": 8,
+      "oa_parameters": "OA(256, 8, 4, 4)",
+      "exact_distance_distribution": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        168,
+        -84,
+        168,
+        3
+      ],
+      "all_nonnegative": false,
+      "negative_entries": [
+        [
+          6,
+          -84
+        ]
+      ]
+    }
+  },
+  "theorem2_universal_neb_exclusion": {
+    "total_group_combinations_excluded": 1475789056,
+    "total_mixed_neb_assignments_excluded": 65536,
+    "non_abelian_max_abelian_subgroup_order": {
+      "D8 x C2": 8,
+      "(C4 x C2) : C2": 8
+    },
+    "required_coordinate_projection_size": 16,
+    "mixed_c4xc4_c2_4_case_bounds": {
+      "b=1": {
+        "num_C4xC4_sites": 1,
+        "max_Phi_P": 1,
+        "max_Omega1_P": 16384,
+        "max_total_P": 16384,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=2": {
+        "num_C4xC4_sites": 2,
+        "max_Phi_P": 1,
+        "max_Omega1_P": 4096,
+        "max_total_P": 4096,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=3": {
+        "num_C4xC4_sites": 3,
+        "max_Phi_P": 1,
+        "max_Omega1_P": 1024,
+        "max_total_P": 1024,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=4": {
+        "num_C4xC4_sites": 4,
+        "max_Phi_P": 1,
+        "max_Omega1_P": 256,
+        "max_total_P": 256,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=5": {
+        "num_C4xC4_sites": 5,
+        "max_Phi_P": 4,
+        "max_Omega1_P": 256,
+        "max_total_P": 1024,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=6": {
+        "num_C4xC4_sites": 6,
+        "max_Phi_P": 16,
+        "max_Omega1_P": 256,
+        "max_total_P": 4096,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=7": {
+        "num_C4xC4_sites": 7,
+        "max_Phi_P": 32,
+        "max_Omega1_P": 256,
+        "max_total_P": 8192,
+        "required_P": 65536,
+        "ruled_out": true
+      },
+      "b=8": {
+        "num_C4xC4_sites": 8,
+        "max_Phi_P": 128,
+        "max_Omega1_P": 128,
+        "max_total_P": 16384,
+        "required_P": 65536,
+        "ruled_out": true
+      }
+    },
+    "b0_f2_4_nondeg_symplectic_forms": 28,
+    "gl4_2_over_sp4_2_orbit_size": 28,
+    "b0_reduced_to_pauli_stabilizer_excluded_by": "Ball-Moreno-Simoens (IEEE TIT 2025, arXiv:2401.06618)"
+  }
+}

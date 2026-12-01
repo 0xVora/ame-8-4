@@ -1,0 +1,97 @@
+{
+  "n_sites": 7,
+  "enforce_ame": true,
+  "solver": "mosek",
+  "n_mult": 18643560,
+  "n_bos_raw": 277645,
+  "n_bos_active": 247965,
+  "max_ppt_uvars": 350,
+  "build_s": 138.708,
+  "peak_rss_mb": 47199.22,
+  "results": [
+    {
+      "t": 64.0,
+      "status": "solsta.optimal",
+      "lam_min_eig": -2.194200432290812e-07,
+      "dobj": -2.194200432290812e-07,
+      "strict_feasible_1e9": false,
+      "lam_scaled_t3": -0.057519647812244265,
+      "feasible": false,
+      "rk_eq_extra": 201,
+      "solve_s": 1538.657,
+      "peak_rss_mb": 28566.3,
+      "stats": {
+        "n_vars": 248346,
+        "n_eq": 561,
+        "n_ineq": 1260,
+        "n_psd_blocks": 7874,
+        "max_psd_dim": 407,
+        "psd_tri_rows": 7959826,
+        "nnz_total": 56714047
+      }
+    },
+    {
+      "t": 192.0,
+      "status": "solsta.optimal",
+      "lam_min_eig": -3.805557805855602e-16,
+      "dobj": -3.805557805855602e-16,
+      "strict_feasible_1e9": true,
+      "lam_scaled_t3": -2.6935311927371696e-09,
+      "feasible": true,
+      "rk_eq_extra": 201,
+      "solve_s": 1006.846,
+      "peak_rss_mb": 41906.4,
+      "stats": {
+        "n_vars": 248346,
+        "n_eq": 561,
+        "n_ineq": 1260,
+        "n_psd_blocks": 7874,
+        "max_psd_dim": 407,
+        "psd_tri_rows": 7959826,
+        "nnz_total": 56714047
+      }
+    },
+    {
+      "t": 1200.0,
+      "status": "solsta.optimal",
+      "lam_min_eig": -1.0334305986285236e-16,
+      "dobj": -1.0334305986285236e-16,
+      "strict_feasible_1e9": true,
+      "lam_scaled_t3": -1.7857680744300889e-07,
+      "feasible": true,
+      "rk_eq_extra": 201,
+      "solve_s": 1042.887,
+      "peak_rss_mb": 44786.48,
+      "stats": {
+        "n_vars": 248346,
+        "n_eq": 561,
+        "n_ineq": 1260,
+        "n_psd_blocks": 7874,
+        "max_psd_dim": 407,
+        "psd_tri_rows": 7959826,
+        "nnz_total": 56714047
+      }
+    },
+    {
+      "t": 2260.0691,
+      "status": "solsta.optimal",
+      "lam_min_eig": -1.0881293134095323e-10,
+      "dobj": -1.0881293134095323e-10,
+      "strict_feasible_1e9": true,
+      "lam_scaled_t3": -1.2561620327951981,
+      "feasible": true,
+      "rk_eq_extra": 201,
+      "solve_s": 1970.96,
+      "peak_rss_mb": 47199.22,
+      "stats": {
+        "n_vars": 248346,
+        "n_eq": 561,
+        "n_ineq": 1260,
+        "n_psd_blocks": 7874,
+        "max_psd_dim": 407,
+        "psd_tri_rows": 7959826,
+        "nnz_total": 56714047
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "C8": {
+    "order": 8,
+    "min_moved_points": 8,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 8230,
+    "sign_subspace_dim": 8226,
+    "approx_dim_with_global_K16_symmetry": 514.375
+  },
+  "D8": {
+    "order": 16,
+    "min_moved_points": 6,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 4435,
+    "sign_subspace_dim": 3921,
+    "approx_dim_with_global_K16_symmetry": 277.1875
+  },
+  "E8 (Z2^3)": {
+    "order": 8,
+    "min_moved_points": 8,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 8416,
+    "sign_subspace_dim": null,
+    "approx_dim_with_global_K16_symmetry": 526.0
+  },
+  "Q8": {
+    "order": 8,
+    "min_moved_points": 8,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 8236,
+    "sign_subspace_dim": null,
+    "approx_dim_with_global_K16_symmetry": 514.75
+  },
+  "AGL(1, 8)": {
+    "order": 56,
+    "min_moved_points": 7,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 1216,
+    "sign_subspace_dim": null,
+    "approx_dim_with_global_K16_symmetry": 76.0
+  },
+  "AGammaL(1, 8)": {
+    "order": 168,
+    "min_moved_points": 6,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 496,
+    "sign_subspace_dim": null,
+    "approx_dim_with_global_K16_symmetry": 31.0
+  },
+  "PSL(2, 7)": {
+    "order": 168,
+    "min_moved_points": 6,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 516,
+    "sign_subspace_dim": null,
+    "approx_dim_with_global_K16_symmetry": 32.25
+  },
+  "PGL(2, 7)": {
+    "order": 336,
+    "min_moved_points": 6,
+    "passes_4_support_bound": true,
+    "trivial_subspace_dim": 355,
+    "sign_subspace_dim": 161,
+    "approx_dim_with_global_K16_symmetry": 22.1875
+  },
+  "ASL(3, 2)": {
+    "order": 1344,
+    "min_moved_points": 4,
+    "passes_4_support_bound": false,
+    "trivial_subspace_dim": 271,
+    "sign_subspace_dim": null,
+    "approx_dim_with_global_K16_symmetry": 16.9375
+  }
+}

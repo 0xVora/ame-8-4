@@ -1,0 +1,50 @@
+{
+  "ame64_gen": {
+    "n": 6,
+    "D": 4,
+    "enforce_stabilizer_binary": false,
+    "num_w_vars": 160,
+    "num_x_vars": 40,
+    "indep_eqs": 52,
+    "free_z": 148,
+    "lambda_opt": -3.2679283894127794e-13,
+    "status": "optimal",
+    "feasible": true
+  },
+  "ame64_stab": {
+    "n": 6,
+    "D": 4,
+    "enforce_stabilizer_binary": true,
+    "num_w_vars": 160,
+    "num_x_vars": 40,
+    "indep_eqs": 101,
+    "free_z": 99,
+    "lambda_opt": -2.315673063631123e-13,
+    "status": "optimal",
+    "feasible": true
+  },
+  "ame84_gen": {
+    "n": 8,
+    "D": 4,
+    "enforce_stabilizer_binary": false,
+    "num_w_vars": 446,
+    "num_x_vars": 97,
+    "indep_eqs": 110,
+    "free_z": 433,
+    "lambda_opt": -8.799805945364699e-13,
+    "status": "optimal_inaccurate",
+    "feasible": true
+  },
+  "ame84_stab": {
+    "n": 8,
+    "D": 4,
+    "enforce_stabilizer_binary": true,
+    "num_w_vars": 446,
+    "num_x_vars": 97,
+    "indep_eqs": 238,
+    "free_z": 305,
+    "lambda_opt": -4.04006632646653e-13,
+    "status": "optimal_inaccurate",
+    "feasible": true
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "ame44": {
+    "n": 4,
+    "D": 4,
+    "full_gram_dim": 10,
+    "num_trace_types": 6,
+    "num_y": 2,
+    "num_q": 2,
+    "blocks": [
+      [
+        [
+          3
+        ],
+        3,
+        1
+      ],
+      [
+        [
+          2,
+          1
+        ],
+        3,
+        2
+      ],
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        1,
+        1
+      ]
+    ],
+    "standalone": {
+      "lambda_star": 0.8924999999999988,
+      "status": "Solved",
+      "feasible": true
+    }
+  },
+  "ame64": {
+    "n": 6,
+    "D": 4,
+    "full_gram_dim": 101,
+    "num_trace_types": 24,
+    "num_y": 9,
+    "num_q": 41,
+    "blocks": [
+      [
+        [
+          5
+        ],
+        4,
+        1
+      ],
+      [
+        [
+          4,
+          1
+        ],
+        6,
+        4
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        6,
+        5
+      ],
+      [
+        [
+          3,
+          1,
+          1
+        ],
+        4,
+        6
+      ],
+      [
+        [
+          2,
+          2,
+          1
+        ],
+        3,
+        5
+      ],
+      [
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        1,
+        4
+      ]
+    ],
+    "standalone": {
+      "lambda_star": 0.910088281907616,
+      "status": "AlmostSolved",
+      "feasible": true
+    }
+  },
+  "ame84": {
+    "n": 8,
+    "D": 4,
+    "full_gram_dim": 1226,
+    "num_trace_types": 98,
+    "num_y": 24,
+    "num_q": 855,
+    "blocks": [
+      [
+        [
+          7
+        ],
+        5,
+        1
+      ],
+      [
+        [
+          6,
+          1
+        ],
+        9,
+        6
+      ],
+      [
+        [
+          5,
+          2
+        ],
+        12,
+        14
+      ],
+      [
+        [
+          5,
+          1,
+          1
+        ],
+        7,
+        15
+      ],
+      [
+        [
+          4,
+          3
+        ],
+        10,
+        14
+      ],
+      [
+        [
+          4,
+          2,
+          1
+        ],
+        11,
+        35
+      ],
+      [
+        [
+          4,
+          1,
+          1,
+          1
+        ],
+        2,
+        20
+      ],
+      [
+        [
+          3,
+          3,
+          1
+        ],
+        6,
+        21
+      ],
+      [
+        [
+          3,
+          2,
+          2
+        ],
+        4,
+        21
+      ],
+      [
+        [
+          3,
+          2,
+          1,
+          1
+        ],
+        3,
+        35
+      ],
+      [
+        [
+          2,
+          2,
+          2,
+          1
+        ],
+        1,
+        14
+      ]
+    ],
+    "standalone": {
+      "lambda_star": 0.7586046693301499,
+      "status": "AlmostSolved",
+      "feasible": true
+    },
+    "with_21_pauli_constants": {
+      "lambda_star": 0.7586046693843401,
+      "status": "AlmostSolved",
+      "feasible": true
+    },
+    "with_21_pauli_and_5th_order_d4_kernel": {
+      "lambda_star": 0.7586046878323907,
+      "status": "NumericalError",
+      "feasible": true
+    },
+    "with_stab_pauli_and_5th_order_d4_kernel": {
+      "lambda_star": 0.7586046827941253,
+      "status": "NumericalError",
+      "feasible": true
+    }
+  }
+}

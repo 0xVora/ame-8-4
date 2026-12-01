@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+.venv_hpc/
+.venv_mosek/
+venv/
+env/
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Compiled binaries & libraries
+bin/
+*.o
+*.so
+*.dylib
+*.out
+
+# Temporary, cache, checkpoint & backup artifacts
+.DS_Store
+*.pkl
+*.npz
+*.pt
+*.bin
+*.tmp
+logs/
+logs_vastai_*/
+backups/
+checkpoints/
+certificates/cache/
+
+# Never commit solver licenses
+*.lic
+mosek.lic

@@ -1,0 +1,33 @@
+{
+  "polar_express_benchmark": {
+    "batch_matrices": 140,
+    "matrix_dim": 256,
+    "svd_cpu_ms": 2378.85,
+    "polar_express_cpu_ms": 1331.76,
+    "cpu_speedup_vs_svd": 1.786,
+    "polar_express_mps_ms": 1417.73,
+    "mps_gpu_speedup_vs_svd": 1.678,
+    "rel_unitarity_err_fp32": 4.364573840121011e-07,
+    "rel_polar_err_vs_svd_fp32": 1.4564945558959153e-05,
+    "rel_unitarity_err_fp64": 7.524172178014623e-16
+  },
+  "ame64_noisy_exact_recovery": {
+    "initial_excess": 0.03967597346331979,
+    "fp32_promo_sweep": 0,
+    "fp64_polished_excess": 0.0,
+    "symbolic_zero_error_verified": true,
+    "unique_amplitudes": [
+      "1/8"
+    ]
+  },
+  "ame44_haar_discovery": {
+    "sweep_found": 50,
+    "fp64_excess": 0.0,
+    "max_fro_error": 1.1934237814275856e-09,
+    "wall_s": 0.91
+  },
+  "ame64_unconstrained_dense_noisy_recovery": {
+    "fp64_excess": 1.3877787807814457e-16,
+    "max_fro_error": 5.249722875945868e-12
+  }
+}
