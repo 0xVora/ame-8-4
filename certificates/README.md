@@ -1,6 +1,6 @@
 # Certificates & Data Manifest (`certificates/`)
 
-This directory contains **97 machine-readable JSON certificates, exact rational dual/primal witnesses, exhaustive orbit tables, and cloud HPC MOSEK 11.2.9 solver outputs** supporting the theorems and barriers documented in [`README.md`](../README.md), [`REPORT.md`](../REPORT.md), and [`THEOREMS.md`](../THEOREMS.md).
+This directory contains **99 machine-readable JSON certificates, exact rational and cyclotomic dual/primal witnesses, exhaustive orbit tables, and cloud HPC MOSEK 11.2.9 solver outputs** supporting the theorems and barriers documented in [`README.md`](../README.md), [`REPORT.md`](../REPORT.md), and [`THEOREMS.md`](../THEOREMS.md).
 
 All exact rational numbers are stored as exact string fractions (`"numerator/denominator"`) so they can be parsed losslessly in Python (`fractions.Fraction`), SymPy, SageMath, or Mathematica.
 
@@ -10,6 +10,8 @@ All exact rational numbers are stored as exact string fractions (`"numerator/den
 
 | File | Description | Verified By |
 | :--- | :--- | :--- |
+| `theorem36_clifford_twisted_subspaces.json` | Exact $\mathbb{F}_{3000073}$ rank witnesses, $\mathbb{Z}[\zeta_{24}]$ invariant bases, and $\mathbb{Q}(\zeta_{24})$ Hermitian $\mathrm{LDL}^\dagger$ Farkas certificates excluding pure $\mathrm{AME}(8, 4)$ and mixed $(\!(8, K, 5)\!)_4$ states across all $43$ Clifford-twisted subgroups $G \le S_8 \ltimes \mathrm{Cl}_1(4)^8$ + Hexacode $3 \cdot S_6$ soundness control | Check 28 (`src/theory/clifford_twisted_subspaces.py`) |
+| `theorem35_d3_oa512_and_halving.json` | Canonical unique additive $\mathrm{OA}(512, 7, 4, 4)$ generator/parity-check matrices, mixed abelian $\mathrm{OA}(1024)$ collapse table, 89-cut exact integer/rational Farkas certificate proving $n_3(z) \le 4$ ($37465811679/8000000000 < 5$), and Split `(3,0)` `6,184`-orbit / `4+4` MITM slice counts | Check 27 (`src/theory/d3_oa512_halving_and_local_degree_theorem.py`) |
 | `hpc_vast_1tb_campaign_summary.json` | Consolidated audit of the $\mathrm{AME}(7, 4)$ exact $\mathbb{Q}$ overlap theorem ($\Lambda_{\max}^2 \le 7/640$), 21 $\mathbb{Q}$ Pauli–Brauer bridge equations, all cloud MOSEK 11.2.9 SDP verdicts, and 5-mode `2x A40` GPU RRR v2 bounds | Check 26 (`src/sdp/ame74_overlap_and_hpc_summary.py`) |
 | `theorem34_inductive_kkt_and_ame84_bounds.json` | 6 exact rational $\mathrm{LDL}^T$ 2-copy Copy-PPT dual certificates ($C_3 \le 1001/100 \dots C_7 \le 2270$, $\mathrm{AME}(8, 4)$ $t \le 8900$) & 1-copy `Z3` KKT bounds | Check 26 (`run_all_verifications.py`) |
 | `theorem29_continuous_overlap_and_gauge_sdp.json` | Exact rational Farkas certificate proving $280|\langle\Phi|\psi\rangle|^2 + 126 W_1 + 45 W_2 + 10 W_3 + W_6 = 49/64$ ($\Lambda_{\max}^2 \le 7/2560$) | Check 22 |
