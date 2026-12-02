@@ -1,6 +1,6 @@
 # Reproducibility & Artifact Evaluation Guide (`REPRODUCIBILITY.md`)
 
-This document provides step-by-step instructions to independently verify every mathematical claim, exact rational certificate, and cloud HPC benchmark in `0xVora/ame-8-4` (`v1.1.0`).
+This document provides step-by-step instructions to independently verify every mathematical claim, exact rational certificate, and cloud HPC benchmark in `0xVora/ame-8-4` (`v1.2.0`).
 
 ---
 

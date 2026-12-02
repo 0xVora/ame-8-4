@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/github/1474783001.svg)](https://doi.org/10.5281/zenodo.24709491)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release: v1.1.0](https://img.shields.io/badge/Release-v1.1.0-brightgreen.svg)](https://github.com/0xVora/ame-8-4/releases/tag/v1.1.0)
+[![Release: v1.2.0](https://img.shields.io/badge/Release-v1.2.0-brightgreen.svg)](https://github.com/0xVora/ame-8-4/releases/tag/v1.2.0)
 [![Exact Verification: 33/33 PASS](https://img.shields.io/badge/Exact%20Verification-33%2F33%20PASS-success.svg)](REPRODUCIBILITY.md)
 [![Problem: IQOQI #35](https://img.shields.io/badge/IQOQI-Open%20Quantum%20Problem%20%2335-informational.svg)](REPORT.md)
 [![Citation: CFF 1.2.0](https://img.shields.io/badge/Citation-CFF%201.2.0-lightgrey.svg)](CITATION.cff)
@@ -124,14 +124,14 @@ For full artifact evaluation instructions, C++17 rebuild commands, and cloud MOS
 
 If you use these proofs, exact rational certificates, HPC benchmarks, or code in your research, please cite this release via Zenodo (also available through GitHub's *"Cite this repository"* button via [`CITATION.cff`](CITATION.cff)):
 
-- **Concept DOI (all versions, resolves to latest `v1.1.0`):** [`10.5281/zenodo.24709491`](https://doi.org/10.5281/zenodo.24709491)
+- **Concept DOI (all versions, resolves to latest `v1.2.0`):** [`10.5281/zenodo.24709491`](https://doi.org/10.5281/zenodo.24709491)
 - **Archived `v1.0.0` Version DOI:** [`10.5281/zenodo.24709492`](https://doi.org/10.5281/zenodo.24709492)
 
 ```bibtex
 @software{ame84_investigation_2026,
   author       = {0xVora},
   title        = {On the Existence of {AME}(8, 4) Pure Quantum States and ((8, 1, 5))\_4 Quantum {MDS} Codes: Algebraic Obstructions, Certified {SDP} Bounds, and Cloud-Scale Feasibility Barriers},
-  version      = {1.1.0},
+  version      = {1.2.0},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24709491},
