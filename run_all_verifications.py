@@ -1,7 +1,7 @@
 r"""
 Master Reproducible Verification Suite (`run_all_verifications.py`) for the AME(8, 4) Investigation.
 
-Re-verifies all 28 theorem suites with explicit epistemic tier tagging on every check:
+Re-verifies all 33 theorem suites with explicit epistemic tier tagging on every check:
 
   - [EXACT LIVE]                 : Independently proven from scratch during this run over exact
                                    arithmetic (Z, Z[i], Z[omega], Q, Q[i], F_2, F_4, F_p, SymPy,
@@ -82,6 +82,20 @@ Suite index:
   [Check 28] [EXACT LIVE + CERT REPLAY + NUMERICAL BENCHMARK] Theorems 36A-C: live Frobenius trace bypass (2^2*4=16, 2^4=16)
              & Z[zeta_24] Hexacode 3.S_6 control, + zero-float replay of all 43/43 n=8 Clifford-twisted subgroups over
              F_3000073, Z[zeta_24] & Q(zeta_24) Hermitian LDL^dagger (pure & mixed ((8,K,5))_4 excluded) + min_L benchmark.
+  [Check 29] [EXACT LIVE + CERT REPLAY] Theorems 37A-C: live Z3 block column-multiset pinning & universal W_5 shell identity,
+             constructive 62-word {c_0, c_1} union W_2^* witness (min d_H=3, max n_3<=3), & live Z3 Q refutation of 8/10 T_f blocks.
+  [Check 30] [EXACT LIVE + CERT REPLAY] Theorems 38A-C: live Schur-Weyl Sp(4,3) rank<=86 & F_839[i] *-ring Diag(2.A_7) rank<=226,
+             characteristic-zero Q(zeta_7, sqrt(2)) & Q(zeta_24, sqrt(5)) LDL^dagger Farkas exclusion of 10 covariant 2.A_7 &
+             primitive Blichfeldt couplings, & 7 non-Clifford C_3 / Dita-Hadamard twisted subspace exclusions.
+  [Check 31] [EXACT LIVE + CERT REPLAY] Theorems 39A-C: live exact Zariski tangent dim=1,226 & complete first-order partner-kernel
+             rigidity (1,121/1,121 non-gauge directions killed, 105 su(4)^7 gauge surviving) across all 21/21 dim=3 [[7,0,4]]_4
+             boundary states, + genuine non-linear OA(128,7,4,3) U(1)^128 torus & 128<256 single-support rank cap.
+  [Check 32] [EXACT LIVE + ARCHIVE] Theorems 40A-C: live Boolean Mobius subset Pauli weights, bipartite purification 4-sector
+             decomposition, exact rational S_5 Young-Seminormal *-symmetrizers, Z3 QF_NRA SU(4) Cartan wt-5 overlap (>=1/10125),
+             + coupled non-central 5-copy Specht + 6-copy hook SDP archive audit.
+  [Check 33] [EXACT LIVE + CERT REPLAY + ARCHIVE] Theorems 41A-B: live Z symplectic-Fourier Poisson summation, exact Q replay of
+             all 5 canonical [[5,3,2]]_4 zero-loss LP pseudo-distributions (256*L_LP=0), live Z[i] verification of non-Clifford
+             U_* unitaries (256*L=3, 4,096D Riemannian gradient === 0), + 4,096D Hessian Morse-Bott audit (neg=0, min_pos=1/2).
 """
 
 from __future__ import annotations
@@ -200,6 +214,11 @@ from src.theory.d3_oa512_halving_and_local_degree_theorem import (
 from src.theory.clifford_twisted_subspaces import (
     verify_all_clifford_twisted_subspaces_zero_trust,
 )
+from src.theory.d3_oa512_w2_core_and_shell_identities import verify_theorems_37abc_zero_trust
+from src.theory.blichfeldt_and_nonclifford_twisted_subspaces import verify_theorems_38abc_zero_trust
+from src.theory.ame74_zariski_rigidity_and_nonlinear_oa128_tori import verify_theorems_39abc_zero_trust
+from src.sdp.noncentral_5copy_specht_and_magic_bounds import verify_theorems_40abc_zero_trust
+from src.theory.k5_u64_symplectic_fourier_and_hessian_theorem import verify_theorems_41ab_zero_trust
 
 
 class VerificationError(AssertionError):
@@ -1145,7 +1164,7 @@ def main() -> None:
 
     def report_pass(check_num: int, tier: str, detail: str) -> None:
         tier_counts[tier] = tier_counts.get(tier, 0) + 1
-        print(f"[PASS {check_num:2d}/28] [{tier}] {detail}")
+        print(f"[PASS {check_num:2d}/33] [{tier}] {detail}")
 
     print("================================================================================")
     print("  AME(8, 4) / ((8, 1, 5))_4 Master Reproducible Verification Suite")
@@ -2046,9 +2065,94 @@ def main() -> None:
         f"Theorems 36A-C: Live Frobenius trace bypass & Z[zeta_24] Hexacode control; all 43/43 n=8 Clifford-twisted groups verified over F_{t36_c['prime_p']}, Z[zeta_24] & Q(zeta_24) LDL^dagger (0 pure/mixed ((8,K,5))_4; min_L={min_l_t36*256:.2f}/256).",
     )
 
+    # [Check 29] Theorems 37A-C: standalone 62-word W_2 core witness, universal W_5 shell identity, & T_f Frechet Q refutation
+    tracker.record_file("theorem37_d3_oa512_w2_core_and_shell_identities.json")
+    t37 = verify_theorems_37abc_zero_trust()
+    require(
+        t37["theorem_37a"]["w5_identity_verified_z3"]
+        and t37["theorems_37bc"]["standalone_w2_core_satisfiable"]
+        and t37["theorems_37bc"]["num_indiv_unsat_tf_blocks"] == 8
+        and t37["theorems_37bc"]["tf_frechet_obstruction_verified_exact_q"],
+        "Theorem 37A-C W_2 core / W_5 shell / T_f Frechet verification failed",
+    )
+    report_pass(
+        29,
+        "EXACT LIVE + CERT REPLAY",
+        "Theorems 37A-C: Live Z3 block pinning & W_5 shell identity, 62-word W_2^* witness (d_H=3, n_3<=3), & 8/10 T_f Frechet polytopes UNSAT over Q.",
+    )
+
+    # [Check 30] Theorems 38A-C: Sp(4,3) & Diag(2.A_7) rank barriers + cyclotomic LDL^dagger exclusion of Blichfeldt & C_3/Dita groups
+    t38_c = tracker.load_json("theorem38_blichfeldt_and_nonclifford_subspaces.json")
+    t38 = verify_theorems_38abc_zero_trust(t38_c)
+    require(
+        t38["zero_float_verified"]
+        and t38["sp43_schur_weyl_max_rank"] == 86
+        and t38["diag_2a7_f839_exact_rank"] == 226
+        and t38["blichfeldt_farkas_groups_verified"] == 10
+        and t38["c3_dita_groups_verified"] == 7,
+        "Theorem 38A-C Blichfeldt / non-Clifford C_3 / Dita-Hadamard zero-float verification failed",
+    )
+    report_pass(
+        30,
+        "EXACT LIVE + CERT REPLAY",
+        "Theorems 38A-C: Sp(4,3) rank<=86, F_839[i] Diag(2.A_7) rank<=226, 10/10 Blichfeldt Q(zeta_7,sqrt2)/Q(zeta_24,sqrt5) LDL^dagger Farkas, & 7/7 C_3/Dita exclusions.",
+    )
+
+    # [Check 31] Theorems 39A-C: Zariski & partner-kernel rigidity of all 21 boundary [[7,0,4]]_4 states + non-linear OA(128) tori
+    tracker.record_file("theorem39_ame74_zariski_rigidity_and_oa128_tori.json")
+    t39 = verify_theorems_39abc_zero_trust()
+    require(
+        t39["num_dim3_states_verified"] == 21
+        and t39["all_zariski_dim_1226"]
+        and t39["all_1121_nongauge_killed"]
+        and t39["surviving_gauge_dim"] == 105
+        and t39["nonlinear_oa128_torus"]["is_genuinely_nonlinear"]
+        and t39["nonlinear_oa128_torus"]["single_support_u4_4cut_rank_upper_bound"] == 128,
+        "Theorem 39A-C AME(7,4) Zariski/kernel rigidity or OA(128) torus verification failed",
+    )
+    report_pass(
+        31,
+        "EXACT LIVE + CERT REPLAY",
+        "Theorems 39A-C: All 21/21 dim=3 [[7,0,4]]_4 states have Zariski dim=1,226 with 1,121/1,121 non-gauge directions killed (105 gauge); non-linear OA(128) U(1)^128 torus verified.",
+    )
+
+    # [Check 32] Theorems 40A-C: bipartite purification 4-sector norms, exact Q[S_5] Specht irreps, & Z3 SU(4) Cartan magic bounds
+    t40_c = tracker.load_json("theorem40_purification_specht_and_magic_bounds.json")
+    t40 = verify_theorems_40abc_zero_trust()
+    require(
+        t40["theorem_40a"]["pi6_sector_table"][3] == [0, 0, 0, 4800]
+        and t40["theorem_40b"]["exact_rational_symmetrizers_verified"]
+        and t40["theorem_40b"]["sum_d_squared"] == 120
+        and Fraction(t40["theorem_40c"]["su4_adapted_wt5_c_max_sq_min"]) == Fraction(1, 10125)
+        and "FEASIBLE" in t40_c["coupled_noncentral_5copy_specht_6copy_hook_sdp_summary"]["target_ame84_coupled_with_21_pauli_constants"]["verdict"],
+        "Theorem 40A-C purification / Specht / magic bound verification failed",
+    )
+    report_pass(
+        32,
+        "EXACT LIVE + ARCHIVE",
+        "Theorems 40A-C: Exact Mobius/purification 4-sector table, Q[S_5] Young-Seminormal *-symmetrizers, Z3 SU(4) Cartan wt-5 >= 1/10,125, & 3,093-var Specht+Hook SDP audit.",
+    )
+
+    # [Check 33] Theorems 41A-B: 3-ququart symplectic-Fourier LP 5-orbit Q witnesses (256*L_LP=0) & Z[i] non-Clifford U(64) Morse-Bott minima
+    t41_c = tracker.load_json("theorem41_k5_u64_fourier_and_hessian.json")
+    t41 = verify_theorems_41ab_zero_trust(t41_c)
+    require(
+        t41["zero_float_verified"]
+        and t41["symplectic_fourier_poisson_verified_z"]
+        and t41["five_orbits_lp_zero_verified_q"] == 5
+        and t41["orbit_1_morse_bott"]["exact_gradient_zero_4096d_z_i"]
+        and t41["orbit_4_morse_bott"]["exact_gradient_zero_4096d_z_i"],
+        "Theorem 41A-B symplectic-Fourier LP or Z[i] U(64) critical-point verification failed",
+    )
+    report_pass(
+        33,
+        "EXACT LIVE + CERT REPLAY + ARCHIVE",
+        "Theorems 41A-B: Live Z symplectic-Fourier identity, 5/5 [[5,3,2]]_4 orbits exact Q LP=0 replay, & Z[i] U_* (256*L=3, 4,096D grad===0, Hessian neg=0, min_pos=1/2).",
+    )
+
     elapsed = time.time() - t0
     print("--------------------------------------------------------------------------------")
-    print("  Epistemic Verification Tier Summary (28 / 28 Checks Passed):")
+    print("  Epistemic Verification Tier Summary (33 / 33 Checks Passed):")
     for tier_name, cnt in sorted(tier_counts.items()):
         print(f"    - {tier_name:36s}: {cnt:2d} check(s)")
     print("--------------------------------------------------------------------------------")
@@ -2057,7 +2161,7 @@ def main() -> None:
         digest_hex, n_bytes = tracker.digests[rel_p]
         print(f"    {digest_hex}  {n_bytes:9d} B  certificates/{rel_p}")
     print("--------------------------------------------------------------------------------")
-    print(f"All 28 verification suites passed cleanly ({elapsed:.2f}s).")
+    print(f"All 33 verification suites passed cleanly ({elapsed:.2f}s).")
     print("================================================================================")
 
 

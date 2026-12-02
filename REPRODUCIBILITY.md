@@ -10,7 +10,7 @@ To maintain strict scientific transparency, all results in this repository are s
 
 | Tier | Scope | Precision / Guarantee | Hardware & Runtime | Command |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tier 1 — Exact Mathematical Proofs** | Theorems 1–36, $\mathrm{AME}(7, 4)$ overlap bound ($\Lambda_{\max}^2 \le 7/640$), 21 $\mathbb{Q}$ Pauli–Brauer eqs | **Zero floating-point tolerance** ($\mathbb{Z}$, $\mathbb{Z}[i]$, $\mathbb{Q}$, $\mathbb{Q}[i]$, $\mathbb{Q}(\zeta_{24})$, $\mathbb{F}_q$, `Z3`) | Any workstation (Python $\ge 3.10$, ~6–8 min) | `python run_all_verifications.py` |
+| **Tier 1 — Exact Mathematical Proofs** | Theorems 1–41, $\mathrm{AME}(7, 4)$ overlap bound ($\Lambda_{\max}^2 \le 7/640$), 21 $\mathbb{Q}$ Pauli–Brauer eqs | **Zero floating-point tolerance** ($\mathbb{Z}$, $\mathbb{Z}[i]$, $\mathbb{Q}$, $\mathbb{Q}[i]$, $\mathbb{Q}(\zeta_7, \sqrt{2})$, $\mathbb{Q}(\zeta_{24}, \sqrt{5})$, $\mathbb{F}_q$, `Z3`) | Any workstation (Python $\ge 3.10$, ~6–9 min) | `python run_all_verifications.py` |
 | **Tier 2 — Instant Certificate Audit** | All MOSEK 11.2.9 HPC JSON certificates + exact $\mathrm{AME}(7, 4)$ & Pauli–Brauer proofs | Exact $\mathbb{Q}$ / `Z3` + machine-readable JSON verdict audit | Any workstation (`< 0.1 s`) | `python src/sdp/ame74_overlap_and_hpc_summary.py` |
 | **Tier 3 — Cloud HPC Reproduction** | Re-solving full $n = 8$ 3-copy (`1.30M` vars), Level-3+ Super-SPO (`555k` vars), and Multi-GPU RRR v2 | Floating-point interior-point (`MOSEK 11.2+`) & Tensor Core RRR (`PyTorch`) | High-RAM CPU (64–128 vCPU, 512 GiB–1 TiB RAM + MOSEK license) / Multi-GPU CUDA node | See [`hpc/README_HPC_SPEC.md`](hpc/README_HPC_SPEC.md) |
 
@@ -18,7 +18,7 @@ To maintain strict scientific transparency, all results in this repository are s
 
 ## 2. Environment Setup (Tier 1 & Tier 2)
 
-No commercial solver or GPU is required to verify all 28 exact theorem suites and audit all stored certificates.
+No commercial solver or GPU is required to verify all 33 exact theorem suites and audit all stored certificates.
 
 ```bash
 git clone https://github.com/0xVora/ame-8-4.git
@@ -43,8 +43,8 @@ Tested environment:
 python run_all_verifications.py
 ```
 Expected outcome:
-- Prints `[PASS 1/28]` through `[PASS 28/28]`
-- Terminates with `All 28 verification suites passed cleanly` (exit code `0`, ~6–8 minutes).
+- Prints `[PASS 1/33]` through `[PASS 33/33]`
+- Terminates with `All 33 verification suites passed cleanly` (exit code `0`, ~6–9 minutes).
 - Every theorem assertion reconstructs matrices and checks factorizations (`LDL^T`, Hermitian `LDL^\dagger` over $\mathbb{Q}(\zeta_{24})$, Walsh–Hadamard blocks, Gaussian-integer commutators, finite-field orbits, `Z3` UNSAT proofs) directly from exact arithmetic without relying on floating-point solver tolerances.
 
 ### 3.2 Instant Audit of Cloud HPC Certificates & $\mathrm{AME}(7, 4)$ Bound (Tier 2)

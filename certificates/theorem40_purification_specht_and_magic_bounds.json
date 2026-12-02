@@ -1,0 +1,43 @@
+{
+  "theorem": "Theorems 40A-C: Subset-Resolved Bipartite Purification 4-Sector Law on Pi_6, Exact Rational Young-Seminormal Non-Central 5-Copy Specht Matrix PSD + 6-Copy Hook Barrier, and Machine-Verified SU(4)-Adapted Cartan Max-Pauli & Stabilizer Magic Bounds",
+  "proof_standard": "ZERO_FLOATING_POINT_EXACT_Q_AND_Z3_QF_NRA",
+  "ame84_subset_pauli_weights_wk": [1, 0, 0, 0, 0, 15, 165, 2625, 39075],
+  "pi6_bipartite_4sector_table": {
+    "0": [16, 0, 0, 0],
+    "1": [0, 0, 0, 0],
+    "2": [0, 0, 0, 0],
+    "3": [0, 0, 0, 4800],
+    "4": [0, 3600, 3600, 39600],
+    "5": [1440, 15840, 15840, 252000],
+    "6": [2640, 42000, 42000, 625200]
+  },
+  "s5_young_seminormal_irreps": {
+    "(5)": 1,
+    "(4,1)": 4,
+    "(3,2)": 5,
+    "(3,1,1)": 6,
+    "(2,2,1)": 5,
+    "(2,1,1,1)": 4,
+    "(1^5)": 1
+  },
+  "coupled_noncentral_5copy_specht_6copy_hook_sdp_summary": {
+    "pos_control_ame64": {"n_vars": 989, "eq_rk": 44, "ineqs": 196, "psd_blocks": 378, "feasible": true},
+    "pos_control_ame87": {"n_vars": 24, "eq_rk": 0, "psd_blocks": 504, "feasible": true},
+    "pure_qs5_ame72_and_ame83_necessity_of_partial_transpose": true,
+    "target_ame84_coupled_with_21_pauli_constants": {
+      "n_vars": 3093,
+      "eq_rk": 63,
+      "ineqs": 258,
+      "psd_blocks": 378,
+      "max_min_eig": -7.800988e-12,
+      "verdict": "FEASIBLE_TWIRLED_BARRIER_EXTENDED_TO_NONCENTRAL_SPECHT_AND_6COPY_HOOK"
+    }
+  },
+  "magic_and_max_pauli_bounds": {
+    "pauli_l2_shells": [1, 0, 0, 0, 0, 840, 4620, 21000, 39075],
+    "cauchy_schwarz_sum_c4_min": "912118/455625",
+    "xi4_min": "456059/14929920000",
+    "su4_cartan_sharp_factor": "1/3",
+    "su4_adapted_wt5_c_max_sq_min": "1/10125"
+  }
+}
