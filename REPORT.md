@@ -2,7 +2,7 @@
 
 **Target Problem:** IQOQI Open Quantum Problem #35 — Existence of an Absolutely Maximally Entangled pure state $|\psi\rangle \in (\mathbb{C}^4)^{\otimes 8}$, equivalently a pure $(\!(8, 1, 5)\!)_4$ quantum MDS code, a 4-unitary $256 \times 256$ tensor, or a 4-dimensional pure $(\!(7, 4, 4)\!)_4$ subspace.
 
-**Release Version:** `v1.2.0` (2026-12-02) | **Zenodo Concept DOI (Latest):** [`10.5281/zenodo.24709491`](https://doi.org/10.5281/zenodo.24709491) (`v1.0.0` archive: [`10.5281/zenodo.24709492`](https://doi.org/10.5281/zenodo.24709492))  
+**Release Version:** `v1.2.0` (2026-12-02) | **Zenodo Concept DOI (Latest):** [`10.5281/zenodo.24709491`](https://doi.org/10.5281/zenodo.24709491) (`v1.2.0`: [`10.5281/zenodo.24740595`](https://doi.org/10.5281/zenodo.24740595); `v1.1.0`: [`10.5281/zenodo.24716195`](https://doi.org/10.5281/zenodo.24716195); `v1.0.0`: [`10.5281/zenodo.24709492`](https://doi.org/10.5281/zenodo.24709492))  
 **Companion Documents:** [`THEOREMS.md`](THEOREMS.md) | [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) | [`certificates/README.md`](certificates/README.md) | [`hpc/README.md`](hpc/README.md)
 
 ---

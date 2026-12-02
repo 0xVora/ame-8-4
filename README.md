@@ -125,7 +125,8 @@ For full artifact evaluation instructions, C++17 rebuild commands, and cloud MOS
 If you use these proofs, exact rational certificates, HPC benchmarks, or code in your research, please cite this release via Zenodo (also available through GitHub's *"Cite this repository"* button via [`CITATION.cff`](CITATION.cff)):
 
 - **Concept DOI (all versions, resolves to latest `v1.2.0`):** [`10.5281/zenodo.24709491`](https://doi.org/10.5281/zenodo.24709491)
-- **Archived `v1.0.0` Version DOI:** [`10.5281/zenodo.24709492`](https://doi.org/10.5281/zenodo.24709492)
+- **`v1.2.0` Version DOI:** [`10.5281/zenodo.24740595`](https://doi.org/10.5281/zenodo.24740595)
+- **Archived `v1.1.0` / `v1.0.0` Version DOIs:** [`10.5281/zenodo.24716195`](https://doi.org/10.5281/zenodo.24716195) (`v1.1.0`), [`10.5281/zenodo.24709492`](https://doi.org/10.5281/zenodo.24709492) (`v1.0.0`)
 
 ```bibtex
 @software{ame84_investigation_2026,
